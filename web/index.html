@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f2e9">
+  <meta name="description" content="TerraLens · локальная лаборатория спутниковых снимков Sentinel-2">
+  <title>TerraLens · Земля в деталях</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workbench">Перейти к анализу</a>
+  <header class="masthead">
+    <div class="frame mast-inner">
+      <a class="wordmark" href="#top" aria-label="TerraLens, начало страницы">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>TerraLens</span>
+      </a>
+      <nav aria-label="Разделы">
+        <a href="#workbench">Лаборатория</a>
+        <a href="#archive">Архив</a>
+        <a href="#research">Качество модели</a>
+      </nav>
+      <span class="source-tag"><span aria-hidden="true"></span> Sentinel-2 <b>·</b> EuroSAT RGB</span>
+    </div>
+  </header>
+
+  <main class="frame" id="top">
+    <section class="intro" aria-labelledby="heading">
+      <div>
+        <p class="kicker">АНАЛИЗ СПУТНИКОВЫХ СНИМКОВ</p>
+        <h1 id="heading">Земля <em>в деталях</em></h1>
+      </div>
+      <div class="intro-side">
+        <p>Рассмотрите снимок, сравните его с архивом и проверьте, как меняется ответ модели при ухудшении видимости.</p>
+        <button type="button" id="upload-button" class="dark-button">
+          <span aria-hidden="true">↑</span> Загрузить снимок
+        </button>
+        <input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+      </div>
+    </section>
+
+    <p class="error" id="global-error" role="alert" hidden></p>
+    <section class="workbench" id="workbench" aria-labelledby="viewer-title">
+      <div class="viewer">
+        <div class="viewer-head">
+          <div class="viewer-title-line"><span class="reticle" aria-hidden="true"></span><h2 id="viewer-title">Поле наблюдения</h2></div>
+          <span class="viewer-format">RGB <span>·</span> 64 × 64</span>
+        </div>
+        <div class="viewer-stage" id="viewer-stage">
+          <div class="scope scope-top" aria-hidden="true"></div><div class="scope scope-bottom" aria-hidden="true"></div>
+          <div class="tile" id="tile">
+            <img id="base-image" alt="Снимок местности" hidden>
+            <div id="heatmap" class="heatmap" aria-hidden="true" hidden></div>
+            <div class="image-placeholder" id="image-placeholder">Открываем архив…</div>
+          </div>
+        </div>
+        <div class="viewer-foot">
+          <div><p id="record-name" class="record-name">Готовим снимок</p><p id="record-source" class="viewer-small">Архив тестовых снимков</p></div>
+          <button type="button" id="overlay-toggle" class="viewer-button" aria-pressed="false" disabled><i aria-hidden="true"></i> Карта влияния</button>
+        </div>
+        <div class="heatmap-legend" id="heatmap-legend" hidden>
+          <span><i class="cold"></i> Закрытие участка повысило оценку</span>
+          <span><i class="hot"></i> Закрытие участка снизило оценку</span>
+        </div>
+      </div>
+
+      <div class="reading">
+        <div class="reading-head"><p class="kicker">ИНТЕРПРЕТАЦИЯ</p><span id="run-indicator" class="run-indicator" data-state="loading" role="status">Загрузка</span></div>
+        <h2 class="class-result" id="top-result">Результат анализа</h2>
+        <p class="truth" id="truth" hidden></p>
+        <ul class="predictions" id="prediction-list" aria-label="Классы по оценке модели">
+          <li class="soft-empty">Оценки появятся после загрузки снимка.</li>
+        </ul>
+        <div class="reading-experiment">
+          <div><h3>Условия съёмки</h3><p>Измените изображение и сравните оценки.</p></div>
+          <label class="field" for="condition-select"><span class="visually-hidden">Условия съёмки</span>
+            <select id="condition-select" disabled><option value="clear">Исходный снимок</option><option value="haze">Дымка</option><option value="blur">Размытие</option><option value="lowres">Низкое разрешение</option></select>
+          </label>
+        </div>
+        <p class="note" id="reading-note">Оценки относятся к десяти классам EuroSAT.</p>
+      </div>
+    </section>
+
+    <section class="neighbors" aria-labelledby="neighbors-title">
+      <div class="neighbors-title">
+        <h2 id="neighbors-title">Похожие участки</h2>
+        <p>По цвету и текстуре</p>
+      </div>
+      <div id="neighbor-list" class="neighbor-list" aria-label="Ближайшие снимки"></div>
+    </section>
+    <dialog id="neighbor-preview" class="neighbor-preview" aria-labelledby="preview-title">
+      <div class="preview-head"><h2 id="preview-title">Сравнить снимки</h2><button id="preview-close" class="outline-button" type="button" autofocus>Закрыть</button></div>
+      <div class="preview-grid">
+        <figure><img id="preview-current" alt="Исследуемый снимок"><figcaption>Текущий снимок</figcaption></figure>
+        <figure><img id="preview-neighbor" alt="Снимок из обучающего архива"><figcaption id="preview-caption"></figcaption></figure>
+      </div>
+      <p class="note">Похожесть рассчитана по признакам цвета и текстуры.</p>
+    </dialog>
+
+    <section class="archive-section" id="archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div><p class="kicker">СНИМКИ SENTINEL-2</p><h2 id="archive-title">Архив местности</h2></div>
+        <label class="field gallery-field"><span>Тип местности</span><select id="gallery-filter" disabled><option value="">Все классы</option></select></label>
+      </div>
+      <div id="example-gallery" class="gallery" aria-label="Снимки из тестовой выборки"></div>
+      <div class="archive-foot">
+        <p id="gallery-count" class="note"></p>
+        <button id="show-more" class="outline-button" type="button" hidden>Ещё снимки</button>
+      </div>
+    </section>
+
+    <section class="research-section" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <div><p class="kicker">ОТЛОЖЕННАЯ ВЫБОРКА</p><h2 id="research-title">Как работает модель</h2></div>
+        <p id="research-source" class="section-description"></p>
+      </div>
+      <div id="research-content" hidden>
+        <div class="stat-strip" id="split-list"></div>
+        <div class="research-grid">
+          <article class="study-card">
+            <h3>Сравнение методов</h3>
+            <table class="metrics-table"><thead><tr><th scope="col">Метод</th><th scope="col">Accuracy</th><th scope="col">Macro F1</th></tr></thead><tbody id="method-rows"></tbody></table>
+            <p class="note" id="calibration-note"></p>
+          </article>
+          <article class="study-card">
+            <h3>Устойчивость к помехам</h3>
+            <p class="study-description">Одни и те же снимки при разных условиях</p>
+            <div id="robustness-list" class="robustness-list"></div>
+          </article>
+          <article class="study-card confusion-card">
+            <h3>Матрица ошибок</h3>
+            <p class="study-description">Строка показывает разметку. Столбец показывает ответ модели.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Матрица ошибок с прокруткой"><table id="confusion-table" class="confusion-table"></table></div>
+          </article>
+          <article class="study-card classes-card">
+            <h3>Полнота по классам</h3>
+            <div id="class-list" class="class-list"></div>
+          </article>
+          <article class="study-card selective-card">
+            <h3>Порог принятия ответа</h3>
+            <p class="study-description">Более высокий порог оставляет меньше снимков для автоматической разметки.</p>
+            <table class="metrics-table"><thead><tr><th scope="col">Порог</th><th scope="col">Доля снимков</th><th scope="col">Точность</th></tr></thead><tbody id="selective-rows"></tbody></table>
+          </article>
+        </div>
+        <article class="study-card augmentation-card" id="augmentation-study" hidden>
+          <div class="augmentation-head">
+            <div><p class="kicker">ДОПОЛНИТЕЛЬНЫЙ ЭКСПЕРИМЕНТ</p><h3>Обучение на снимках с помехами</h3></div>
+            <p class="study-description" id="augmentation-setup"></p>
+          </div>
+          <table class="metrics-table"><thead><tr><th scope="col">Условия</th><th scope="col">Исходная модель</th><th scope="col">Обучение с помехами</th></tr></thead><tbody id="augmentation-rows"></tbody></table>
+          <p class="note" id="augmentation-note"></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer"><div class="frame footer-inner"><strong>TerraLens</strong><span>Локальная лаборатория · снимки EuroSAT на основе Copernicus Sentinel-2</span><a href="#top">Наверх ↑</a></div></footer>
+</body>
+</html>

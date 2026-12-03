@@ -1,0 +1,507 @@
+{
+  "dataset": {
+    "name": "EuroSAT RGB",
+    "source_url": "https://zenodo.org/records/7711810",
+    "archive_sha256": "b4f5b234ecb7d7ff9c6cddb046543b4717c53fd6e9815be6c0e80cc614f51b90",
+    "counts": {
+      "train": 3900,
+      "validation": 900,
+      "test": 1200
+    },
+    "seed": 42,
+    "requested_per_class": 600,
+    "exact_duplicates_removed": 0,
+    "grouping": "Стратификация по классу после удаления дубликатов RGB. Деление выполнено по фрагментам.",
+    "split_file": "split.csv"
+  },
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "models": [
+    {
+      "id": "dummy",
+      "name": "Частоты классов",
+      "accuracy": 0.1,
+      "macro_f1": 0.01818181818181818
+    },
+    {
+      "id": "color",
+      "name": "Цвет",
+      "accuracy": 0.7358333333333333,
+      "macro_f1": 0.7321988664306395,
+      "validation_macro_f1": 0.7446888415258105,
+      "C": 1.6
+    },
+    {
+      "id": "texture",
+      "name": "Цвет и текстура",
+      "accuracy": 0.8433333333333334,
+      "macro_f1": 0.8424564846312933,
+      "validation_macro_f1": 0.848130419536667,
+      "C": 0.1
+    }
+  ],
+  "selected_model": "texture",
+  "calibration": {
+    "temperature": 1.2384290113828982,
+    "accuracy": 0.8433333333333334,
+    "ece_before": 0.039267059092720394,
+    "ece_after": 0.019473409801721565,
+    "nll_before": 0.4734730124473572,
+    "nll_after": 0.46007874608039856,
+    "bins": 10
+  },
+  "confusion": [
+    [
+      99,
+      0,
+      0,
+      2,
+      0,
+      0,
+      4,
+      0,
+      13,
+      2
+    ],
+    [
+      0,
+      115,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      4,
+      93,
+      2,
+      3,
+      3,
+      9,
+      4,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      86,
+      1,
+      0,
+      10,
+      3,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      108,
+      0,
+      3,
+      3,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      5,
+      0,
+      0,
+      110,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      6,
+      1,
+      13,
+      14,
+      2,
+      4,
+      79,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      118,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      1,
+      14,
+      1,
+      6,
+      1,
+      0,
+      89,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      115
+    ]
+  ],
+  "class_metrics": [
+    {
+      "label": "AnnualCrop",
+      "precision": 0.8389830508474576,
+      "recall": 0.825,
+      "f1": 0.8319327731092437,
+      "support": 120
+    },
+    {
+      "label": "Forest",
+      "precision": 0.9583333333333334,
+      "recall": 0.9583333333333334,
+      "f1": 0.9583333333333334,
+      "support": 120
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "precision": 0.8017241379310345,
+      "recall": 0.775,
+      "f1": 0.788135593220339,
+      "support": 120
+    },
+    {
+      "label": "Highway",
+      "precision": 0.7049180327868853,
+      "recall": 0.7166666666666667,
+      "f1": 0.7107438016528925,
+      "support": 120
+    },
+    {
+      "label": "Industrial",
+      "precision": 0.9310344827586207,
+      "recall": 0.9,
+      "f1": 0.9152542372881356,
+      "support": 120
+    },
+    {
+      "label": "Pasture",
+      "precision": 0.873015873015873,
+      "recall": 0.9166666666666666,
+      "f1": 0.8943089430894309,
+      "support": 120
+    },
+    {
+      "label": "PermanentCrop",
+      "precision": 0.7314814814814815,
+      "recall": 0.6583333333333333,
+      "f1": 0.6929824561403509,
+      "support": 120
+    },
+    {
+      "label": "Residential",
+      "precision": 0.9076923076923077,
+      "recall": 0.9833333333333333,
+      "f1": 0.944,
+      "support": 120
+    },
+    {
+      "label": "River",
+      "precision": 0.712,
+      "recall": 0.7416666666666667,
+      "f1": 0.726530612244898,
+      "support": 120
+    },
+    {
+      "label": "SeaLake",
+      "precision": 0.9663865546218487,
+      "recall": 0.9583333333333334,
+      "f1": 0.9623430962343096,
+      "support": 120
+    }
+  ],
+  "robustness": [
+    {
+      "id": "clear",
+      "name": "Исходное изображение",
+      "accuracy": 0.8433333333333334,
+      "macro_f1": 0.8424564846312933,
+      "mean_confidence": 0.836946427822113
+    },
+    {
+      "id": "haze",
+      "name": "Дымка",
+      "accuracy": 0.245,
+      "macro_f1": 0.15847600743733406,
+      "mean_confidence": 0.8220452070236206
+    },
+    {
+      "id": "blur",
+      "name": "Гауссово размытие",
+      "accuracy": 0.30666666666666664,
+      "macro_f1": 0.21674113893938257,
+      "mean_confidence": 0.8267289400100708
+    },
+    {
+      "id": "lowres",
+      "name": "16×16 пикселей",
+      "accuracy": 0.24416666666666667,
+      "macro_f1": 0.14567088480366305,
+      "mean_confidence": 0.8304994702339172
+    }
+  ],
+  "selective": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.8433333333333334,
+      "accepted": 1200
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9833333333333333,
+      "accuracy": 0.8483050847457627,
+      "accepted": 1180
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9008333333333334,
+      "accuracy": 0.879740980573543,
+      "accepted": 1081
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7533333333333333,
+      "accuracy": 0.9247787610619469,
+      "accepted": 904
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.6533333333333333,
+      "accuracy": 0.9540816326530612,
+      "accepted": 784
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.5391666666666667,
+      "accuracy": 0.9721792890262752,
+      "accepted": 647
+    }
+  ],
+  "examples": [
+    {
+      "id": "sat-0000",
+      "label": "AnnualCrop",
+      "predicted": "AnnualCrop",
+      "confidence": 0.9999912977218628
+    },
+    {
+      "id": "sat-0001",
+      "label": "AnnualCrop",
+      "predicted": "River",
+      "confidence": 0.9800256490707397
+    },
+    {
+      "id": "sat-0002",
+      "label": "AnnualCrop",
+      "predicted": "AnnualCrop",
+      "confidence": 0.9999488592147827
+    },
+    {
+      "id": "sat-0003",
+      "label": "Forest",
+      "predicted": "Forest",
+      "confidence": 0.9997988343238831
+    },
+    {
+      "id": "sat-0004",
+      "label": "Forest",
+      "predicted": "HerbaceousVegetation",
+      "confidence": 0.7337905168533325
+    },
+    {
+      "id": "sat-0005",
+      "label": "Forest",
+      "predicted": "Forest",
+      "confidence": 0.9997643828392029
+    },
+    {
+      "id": "sat-0006",
+      "label": "HerbaceousVegetation",
+      "predicted": "HerbaceousVegetation",
+      "confidence": 0.9980378746986389
+    },
+    {
+      "id": "sat-0007",
+      "label": "HerbaceousVegetation",
+      "predicted": "Industrial",
+      "confidence": 0.9488791823387146
+    },
+    {
+      "id": "sat-0008",
+      "label": "HerbaceousVegetation",
+      "predicted": "HerbaceousVegetation",
+      "confidence": 0.9963210821151733
+    },
+    {
+      "id": "sat-0009",
+      "label": "Highway",
+      "predicted": "Highway",
+      "confidence": 0.9993959665298462
+    },
+    {
+      "id": "sat-0010",
+      "label": "Highway",
+      "predicted": "Residential",
+      "confidence": 0.9750522971153259
+    },
+    {
+      "id": "sat-0011",
+      "label": "Highway",
+      "predicted": "Highway",
+      "confidence": 0.9956783652305603
+    },
+    {
+      "id": "sat-0012",
+      "label": "Industrial",
+      "predicted": "Industrial",
+      "confidence": 1.0
+    },
+    {
+      "id": "sat-0013",
+      "label": "Industrial",
+      "predicted": "PermanentCrop",
+      "confidence": 0.8016253113746643
+    },
+    {
+      "id": "sat-0014",
+      "label": "Industrial",
+      "predicted": "Industrial",
+      "confidence": 0.9999984502792358
+    },
+    {
+      "id": "sat-0015",
+      "label": "Pasture",
+      "predicted": "Pasture",
+      "confidence": 0.9967580437660217
+    },
+    {
+      "id": "sat-0016",
+      "label": "Pasture",
+      "predicted": "SeaLake",
+      "confidence": 0.781535804271698
+    },
+    {
+      "id": "sat-0017",
+      "label": "Pasture",
+      "predicted": "Pasture",
+      "confidence": 0.9964612126350403
+    },
+    {
+      "id": "sat-0018",
+      "label": "PermanentCrop",
+      "predicted": "PermanentCrop",
+      "confidence": 0.9953709244728088
+    },
+    {
+      "id": "sat-0019",
+      "label": "PermanentCrop",
+      "predicted": "Industrial",
+      "confidence": 0.9696457386016846
+    },
+    {
+      "id": "sat-0020",
+      "label": "PermanentCrop",
+      "predicted": "PermanentCrop",
+      "confidence": 0.9952541589736938
+    },
+    {
+      "id": "sat-0021",
+      "label": "Residential",
+      "predicted": "Residential",
+      "confidence": 0.9995439648628235
+    },
+    {
+      "id": "sat-0022",
+      "label": "Residential",
+      "predicted": "Industrial",
+      "confidence": 0.5967854857444763
+    },
+    {
+      "id": "sat-0023",
+      "label": "Residential",
+      "predicted": "Residential",
+      "confidence": 0.9989572763442993
+    },
+    {
+      "id": "sat-0024",
+      "label": "River",
+      "predicted": "River",
+      "confidence": 0.9982663989067078
+    },
+    {
+      "id": "sat-0025",
+      "label": "River",
+      "predicted": "AnnualCrop",
+      "confidence": 0.9999752044677734
+    },
+    {
+      "id": "sat-0026",
+      "label": "River",
+      "predicted": "River",
+      "confidence": 0.9982328414916992
+    },
+    {
+      "id": "sat-0027",
+      "label": "SeaLake",
+      "predicted": "SeaLake",
+      "confidence": 0.9999784231185913
+    },
+    {
+      "id": "sat-0028",
+      "label": "SeaLake",
+      "predicted": "AnnualCrop",
+      "confidence": 0.9663119316101074
+    },
+    {
+      "id": "sat-0029",
+      "label": "SeaLake",
+      "predicted": "SeaLake",
+      "confidence": 0.9999713897705078
+    }
+  ]
+}

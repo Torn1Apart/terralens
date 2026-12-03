@@ -1,0 +1,3068 @@
+{
+  "dataset": "EuroSAT RGB",
+  "archive_sha256": "b4f5b234ecb7d7ff9c6cddb046543b4717c53fd6e9815be6c0e80cc614f51b90",
+  "panel_seed": 91277,
+  "previous_split_seed": 42,
+  "panel_per_class": 60,
+  "panel_count": 600,
+  "clean_fit_count": 3900,
+  "augmented_fit_count": 15600,
+  "augmented_fit_weight": 3900.0,
+  "features": "texture",
+  "C": 0.1,
+  "training_weights": {
+    "clear": 0.5,
+    "haze": 0.16666666666666666,
+    "blur": 0.16666666666666666,
+    "lowres": 0.16666666666666666
+  },
+  "scope": "Новый набор фрагментов EuroSAT с уникальными именами и RGB-хешами относительно исходного деления. Дымка, размытие и пониженное разрешение заданы искусственно.",
+  "results": [
+    {
+      "condition": "clear",
+      "clean_training": {
+        "accuracy": 0.8433333333333334,
+        "macro_f1": 0.8426114214493697
+      },
+      "augmented_training": {
+        "accuracy": 0.84,
+        "macro_f1": 0.8375903448442685
+      }
+    },
+    {
+      "condition": "haze",
+      "clean_training": {
+        "accuracy": 0.25,
+        "macro_f1": 0.17499439621330679
+      },
+      "augmented_training": {
+        "accuracy": 0.7833333333333333,
+        "macro_f1": 0.7802396187722199
+      }
+    },
+    {
+      "condition": "blur",
+      "clean_training": {
+        "accuracy": 0.2966666666666667,
+        "macro_f1": 0.21080987638310145
+      },
+      "augmented_training": {
+        "accuracy": 0.7766666666666666,
+        "macro_f1": 0.7757577737364912
+      }
+    },
+    {
+      "condition": "lowres",
+      "clean_training": {
+        "accuracy": 0.24,
+        "macro_f1": 0.1517083270016852
+      },
+      "augmented_training": {
+        "accuracy": 0.7866666666666666,
+        "macro_f1": 0.7824881384660498
+      }
+    }
+  ],
+  "panel": [
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1767.jpg",
+      "pixel_sha256": "c657bcaa5973d4444e0725e9eb7526b9e9035d309935ae5690df6ae19cb20abd"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2329.jpg",
+      "pixel_sha256": "a1734263ce8514b29b33b9ca311b3c82978e91d58725b27aeb62dfaf8afbedc9"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_457.jpg",
+      "pixel_sha256": "5300cb61339b15cb9bc119a76ab03963d8e35acafbe0414a2ad81b66be006e17"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2470.jpg",
+      "pixel_sha256": "0c748d720932096cb0c1b58c5db40964ae937873d4a9e8236c5b30a3ad7b7926"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_397.jpg",
+      "pixel_sha256": "e62274410865be6df6054d7a97095ca1ab7f88aa57604bb14b261d38a2aafa11"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2073.jpg",
+      "pixel_sha256": "94a49b935d44b400c6b80f73aef8e454ae4ecfb39ae934fa2684a5ebc5bf0d19"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1235.jpg",
+      "pixel_sha256": "a7a3f79a75c2dfcd3c7799e630704156784d72075cab512fd918534a8ec6c41f"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1520.jpg",
+      "pixel_sha256": "16e4ce73a6e8e55403b117c6a0f03894264e91f05e146c5cae710280cbaa8ac7"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2301.jpg",
+      "pixel_sha256": "e437a6217be3b1f2192efc3f691eb0c4faa5dcf86dbee1fe5dc6240b31273012"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_733.jpg",
+      "pixel_sha256": "4fb75f1ee7bc0f53012eed04eee36b0c502534bef9a6c367b1bfd9bedc7efd38"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1967.jpg",
+      "pixel_sha256": "ab96b4dfa63e91f67197df79ec5aed0853836aa33bc4ad0e07686cbb4d5f7545"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2020.jpg",
+      "pixel_sha256": "7dedbdf0000bdaeecb8156ace8e4c27d9ff5f7a921b5e28959ca699310380e3f"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1954.jpg",
+      "pixel_sha256": "c8b095169f74bba4e87ad43d4bd6bdad56a2f7d6aa6cf567cddd9674ce9a7600"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2150.jpg",
+      "pixel_sha256": "c74511823b68f2388d8d86d0ba4a101f169e9fc926bc08ea429e4e74000b87d7"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2476.jpg",
+      "pixel_sha256": "2f673a8beabc9a0ac35a06ad91909370882608b43a2b6739cd4fe66f44e1e21a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1513.jpg",
+      "pixel_sha256": "0dfe0086841617e9cdd789fb28cacc70c8e8aa9e0f66cdc858152b5883bf5469"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1501.jpg",
+      "pixel_sha256": "f1ac9dda37622395c34e97eff61f97c87332ce2a904fa488d9c889ea5697466f"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1540.jpg",
+      "pixel_sha256": "be007f385da0741a88f40029d2a28c5ba5b5cf4b6a7df8608ce559445ab52088"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_500.jpg",
+      "pixel_sha256": "e0a6a848b238cccaef7c3fdc9a897ba1d021e54878ed6c39d20e725f7cb46a6c"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2627.jpg",
+      "pixel_sha256": "52f9eba68df74f02f47e32f65f174ee45ddcc6d2141582b881a8e4ab070bc772"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2713.jpg",
+      "pixel_sha256": "352b01b1cc1e294724f0088a0becd5a116c95162269731286a8e95721ff50d1b"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2904.jpg",
+      "pixel_sha256": "1f6d2c5b081a750b7d2daf38e38d5a7509cf1c6a3d6807e41c68dadd515de384"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2880.jpg",
+      "pixel_sha256": "7315e37808660b9fbeac89b395abba884a8e5df4bdcdaf26199411a7cf26b8fa"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_187.jpg",
+      "pixel_sha256": "b9127b0dafb48f8c5bb5118d73d437d91e256d7d0b2b4914eabb3b4a23a8de98"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2817.jpg",
+      "pixel_sha256": "e470b291a29a002f87cac49410047473062d95cab71190398ed130627e32a488"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1912.jpg",
+      "pixel_sha256": "b0f79509f3291ac8c4d7586a92c190737f5419f140289e6850ab1bee47164544"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1062.jpg",
+      "pixel_sha256": "0cc9f7f37a58938d91792d750f2834843e19af8a4109c9d31e9429be054742d3"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_56.jpg",
+      "pixel_sha256": "19de350b2710cb9d7bab3c6311168df084114ea400ecd12d4cbfae5e1276fc8d"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2638.jpg",
+      "pixel_sha256": "a2dfa674986a77b231e6b4fbe92031d0cd2705e5ec691978d545cc635ae3582d"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2923.jpg",
+      "pixel_sha256": "712a243b8d124292a0b56eb96d5f02072a98c8fd2d165195242c5c7f7c20974d"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1609.jpg",
+      "pixel_sha256": "c90c3623156c02777b6fbd48aee5339c66359fa6146319bfb83d11f934d7e53a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1370.jpg",
+      "pixel_sha256": "d2536040ed336775f766e005ff67e0a177edee85e86b52dd375f1b6f3c1b54c0"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_477.jpg",
+      "pixel_sha256": "c701237d67e49d982abc8cbc6f9e1cbdedbb429fe6be356e2613fa3bc9f1cfea"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2015.jpg",
+      "pixel_sha256": "321973bb18541565ad050f962f79d7a45d07c627127794b5f60f0c89082f5b84"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1983.jpg",
+      "pixel_sha256": "bd5e37af45f50e680dac299e6507c0ab1bfad1e063e13b89325b051d90b0f0b6"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1201.jpg",
+      "pixel_sha256": "1064ebc440cedac471c1aa35f875fd3a5496fdf5ca50ccf8d29c123543041091"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1760.jpg",
+      "pixel_sha256": "5cfb5d9735f5f3e2bea13f22247e8db566423cace6e8b0c7acc84dd0c8770593"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2985.jpg",
+      "pixel_sha256": "f8117725339a0e766fb0309c3a7b03378a1244a7b73cb5ae5e71ab21dbef9674"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1525.jpg",
+      "pixel_sha256": "f1eb1e727d53ad7783e5a721d364f9c3f93ca18f0f2f98fd445107f4e715a8d9"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2970.jpg",
+      "pixel_sha256": "76de29ef0d2ffda463acbb246d5672435a3236a46f86603d3300f3ca0471c7c2"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2907.jpg",
+      "pixel_sha256": "49f34b2d6fce1d7c1e089360d6280a3aad76ac27c3bbf12ece26f69ead58b832"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2432.jpg",
+      "pixel_sha256": "643ca60628509ea8150c8d08e51c5f7bb6e7e2e74bf97f87cc30f3a50f41d4d3"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_587.jpg",
+      "pixel_sha256": "2a2d3328e718ce350afeba3d9cf8771831e491adfda242f29f1cd47248cc5b6a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2266.jpg",
+      "pixel_sha256": "0dc1501c440534dfa9e6a7270ed28cc702a6b60f1ec26082bcd46868d27b2fbc"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_257.jpg",
+      "pixel_sha256": "23feddbd98eab7ef30dfd1827c4e28f36ed3c9eea2f0ca8684b374c92a2c3e9a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1037.jpg",
+      "pixel_sha256": "fe6cd528e25f196ce32cbabaaaa45a0e27b696753f8ffc79ae5d4a75b3a52e6a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1361.jpg",
+      "pixel_sha256": "b3178827611d73d028b78186c103cc8681583ce300cef5624739183e5867ea99"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2343.jpg",
+      "pixel_sha256": "e25c9e471c847f665bffdfb0083c0f668fa4e6b30e1bed44cb9872d2b381f38e"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2494.jpg",
+      "pixel_sha256": "9843ec8f00e82f942cce7accf25f452a2e5cdc725348635d418957648e5121b2"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2816.jpg",
+      "pixel_sha256": "d40ee10050fb45ac656e52cd05b555351ffbeb07b4a22fe7189264f05f2fc63a"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2969.jpg",
+      "pixel_sha256": "e79752703c3ca64cc30aecb5f49d3ca73af0f26c0b1e002fa53d8dc9a2fc021b"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1769.jpg",
+      "pixel_sha256": "29803034c7cb53df4423fad407bcdaa2c17f720b6c5781721e01b5eca8e03acf"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2911.jpg",
+      "pixel_sha256": "0f84bab6a63cd7c034d6aafd4e6d0391faf342322bda0a2c08e46a1ed2e8a323"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_1745.jpg",
+      "pixel_sha256": "1bfed04d69d2a8ed247d8a599f1f1274d46a0998cbd15f1acec2e2f278dcc2ac"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_883.jpg",
+      "pixel_sha256": "ec1ec5511bd274d64efd5e48d70fe0fbc5d959b40bfcd9561d062e8a04ed181c"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_730.jpg",
+      "pixel_sha256": "4f750087f13c6637f1996b73dc6dc69f7d323590cd0fe6394234ac07b58d67cd"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2473.jpg",
+      "pixel_sha256": "2cc8092aff42e5d0c5a8df3e2fd5eaca92ac2b1712a7bf9bb17a179a668c7b8e"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_776.jpg",
+      "pixel_sha256": "c4d343a547c35e347e3e4af7233bff4789cac2ad7140f2276f17ce9a173fc108"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_2304.jpg",
+      "pixel_sha256": "a2a92c3649586a3c28f234c7385d5a53c155feaa3ef1c690dc891c56d4ff7f25"
+    },
+    {
+      "label": "AnnualCrop",
+      "archive_member": "EuroSAT_RGB/AnnualCrop/AnnualCrop_223.jpg",
+      "pixel_sha256": "c87b3de06d2307dbdde1c6e28576fd78f0d8c8628566b8b1bd296ec277864353"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_421.jpg",
+      "pixel_sha256": "b0bd2969b6c4b9220fc0f047e72d4f210cc3550006d46a304f1f673669558473"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2237.jpg",
+      "pixel_sha256": "e62460e46999fcb68971b2df8e21a6fdbe8be01318d355f16506b90cd6b318b3"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2052.jpg",
+      "pixel_sha256": "d19f67e8d457b8b025281212b83b3dff45fe5bf024d1a050cf907b05ef3d66f6"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1421.jpg",
+      "pixel_sha256": "8589ae28a300cb67a7bec8bf5fd9bf28680e2694d09401ce3d76e250db492d0d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2173.jpg",
+      "pixel_sha256": "70fa97cbfd0db79fffd6928832654ed6fedc836a973a79877135266381b0e2fa"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1068.jpg",
+      "pixel_sha256": "91a4173b71b1ac96fcee6ccf5b3d7beadeefcb0e40315717d4443c861d95302c"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1205.jpg",
+      "pixel_sha256": "bde84e0e0d81ad026ce24e16f27977096872b710500712005c30972c0dc19185"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_672.jpg",
+      "pixel_sha256": "de6eb2a0de05f2189f963b932d61187f3e2f473d62949f1ec69963c460539af1"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_870.jpg",
+      "pixel_sha256": "8304f28ce0c20b78c04a8910e37bf1e488d6c99ca3036364e602774b7d7bceb8"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2807.jpg",
+      "pixel_sha256": "bbca10bf73ebb03901cd66a6a1f6b9041a995f28f84a991ac14010177c1d684a"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1169.jpg",
+      "pixel_sha256": "1800e03d743ce4117088b31217df62807fc9f60449059c5ef85aa77b00a47cc2"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_347.jpg",
+      "pixel_sha256": "92500c57f3addc2cb40ebadaa947e1c4d1f267e7801e34d7c2a505c784cd2bee"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1626.jpg",
+      "pixel_sha256": "b8958cecd5acc9262481ce200d565785def149c6dbe98f498f2f3ea1239a387f"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_644.jpg",
+      "pixel_sha256": "ffb82124d6556c3f5f8b1f1ab8c6c0158e58a73fff9a4705dcf3fcc18a1985b6"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_144.jpg",
+      "pixel_sha256": "ae078ec066886f875d747bc9c0b445306813f313a515a5497007bc29b617c0f7"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1957.jpg",
+      "pixel_sha256": "6a91535477e651077da01962b80ed09a7bc9462c67ece2b7f18f0eb25b797092"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2496.jpg",
+      "pixel_sha256": "e0bce20c66ac24a69c02a7745eabe3f34e3ed049e98ba4c59e1957fca6e2e42f"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2994.jpg",
+      "pixel_sha256": "9b218d07c9d9a237ec10b98bed0d2d20bc260353451f5802a47ad7f7d796b6e9"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2907.jpg",
+      "pixel_sha256": "07609d181c4a2d92b5900242a4abf2bc1107c0c4fe151ae21b35ac9bf7b1086d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_933.jpg",
+      "pixel_sha256": "7f9b89e3f12799e24d3e787442b9349c9c959b745dd1659c4b75abf2b3569b4d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2204.jpg",
+      "pixel_sha256": "a6688dd6fa45f91db250546e90219c61b7f8db041b6d2f52c33a8c0aa87042fd"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2224.jpg",
+      "pixel_sha256": "875cc82a6061f799eab7e7e85295b2062e890c9aa585a3a2d8eaf1d89fef103d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1018.jpg",
+      "pixel_sha256": "28f52424214b2ac3878f65b8c34641a80ee731cc3a1c5e0d39527214b5055e04"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1081.jpg",
+      "pixel_sha256": "f198e49567607ed132c5117128949dae1a5252205958721ee75d74a06a220d65"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_249.jpg",
+      "pixel_sha256": "2388a14eeb0905621d80320c9a321d1c6b8c0d2e9557d70aee97d07037ff38a6"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2542.jpg",
+      "pixel_sha256": "703505a76600568a7db99c533ae402e35b3b406aad7ba5545821e4ea67495621"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_267.jpg",
+      "pixel_sha256": "e5482e996acb34dd1cad39540e9c5b7388f9aea88dde174cee7dfe54af89ec6d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2136.jpg",
+      "pixel_sha256": "df0ac82e4a13dc7aa3d540f65ddc593f28779a303cfaa539a875465b3a07d079"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_895.jpg",
+      "pixel_sha256": "3ba47b858c949d2e89820a16c0dac4005ac9916ec6c33bf791406527b9a57b4b"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1160.jpg",
+      "pixel_sha256": "a13797eb38bfd57fcd200bb5426f0bb44636f0563963715961dfd3133a0940e4"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1510.jpg",
+      "pixel_sha256": "343059a547586669f32853e85d76d32bfdd85e8a7c76af02b182d7d1599d8a72"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_838.jpg",
+      "pixel_sha256": "03ac1e7cdf76013b0cdc2e1bf8ae88f7cf3ea3be3e214578e1024836336b154e"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2890.jpg",
+      "pixel_sha256": "5b8379d350f4c15f5fb348dba1b26afdf2c17e0abf724feb1f400a2b6aacd09f"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2952.jpg",
+      "pixel_sha256": "5c5652e2495c2d3495ffa5964d8dc7ce8cb173c58320be61fdf34036b4d52b12"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_751.jpg",
+      "pixel_sha256": "a2b7e0c7cc7b2aa20b752af39155828f7dab794dd0fc62c585b054c0fb8369f4"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1509.jpg",
+      "pixel_sha256": "622c910675ffe744d147e9fd7625400af1ebb6783d771336bf3d098ff9856136"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_629.jpg",
+      "pixel_sha256": "3b72fb1274375d13c08d18204f92d4aab9e628a68abe10ffa4cfd460f7863b05"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2200.jpg",
+      "pixel_sha256": "9275f2743e1aad02ea7474083c52c596bf18e1e0848cf2ad1ba2173155825cc1"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2644.jpg",
+      "pixel_sha256": "95d8e6b21d668056e7ba2924c65cde1b3a30467664d077f62f04a4932ef93df6"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_730.jpg",
+      "pixel_sha256": "8876a8d453228ae8bc5961392dfe6b4846a3c5f55292756b76c785c8064a8da4"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2182.jpg",
+      "pixel_sha256": "7bcb14823dd759dd8ed2c8f1af7f51f2799b726dfa73ab78ecf038095cc5b129"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2970.jpg",
+      "pixel_sha256": "d3b4965e6ac13910c4ffc61e0144bb26aa1ca639ac3d07c7ef8285a46c55f7a0"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1812.jpg",
+      "pixel_sha256": "40ceee194b04ffffb3c7e85d544001a875fce3049432c7ce871e1d3210338bcb"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_873.jpg",
+      "pixel_sha256": "c647e61060e223f3f2c3d325367362fb17eba32f7179cd381190115d256d470a"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_375.jpg",
+      "pixel_sha256": "0a4cc918ebf651f70002799cfeae53b16578e1eec4c409ed71153a80764f1455"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1895.jpg",
+      "pixel_sha256": "e0e9cdce90ef933bde54e9bb4eb123a19e397577c3a6fcea25b88f963c2d79a8"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1856.jpg",
+      "pixel_sha256": "3f7dee395beceb82dedc0ecd14742b85372e19d757f4b37b292970aedf2377fa"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1964.jpg",
+      "pixel_sha256": "23221e17bc4b30514991867f0b7596893169d59dad3a7e0736e7c31dbbea87d9"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2180.jpg",
+      "pixel_sha256": "e64b365e5d8e6b69f8c79f7f89ad5b4bc8a4508f2a1d9374e0d5409f4263551d"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_477.jpg",
+      "pixel_sha256": "e169ad0a0937be68745384a53f7705b1b3542adec0aa538a04c10835869d0324"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2189.jpg",
+      "pixel_sha256": "a8c08992ecf8159fba3d6aa2f6f676a12d64be71eb67a17c34bcce82a85e2983"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_907.jpg",
+      "pixel_sha256": "36f604d6136ddbabed51da822dc073a9eeadb28a5169985ab0df5d9a2885226c"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_735.jpg",
+      "pixel_sha256": "739abcd4de35de3ac47e8fdd3c818cae8b90b9bb6e68930c716f740ab21426c4"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_456.jpg",
+      "pixel_sha256": "6c10e27dd2a1ca3a9f6d9296a51102e6f528044bf57dfede4fc96df921d51fd8"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1284.jpg",
+      "pixel_sha256": "da5d94ac69b90d0fecd9db51bbf9d3b76b850e66f252a3e62d216576656a292b"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2628.jpg",
+      "pixel_sha256": "0095fd3a765fc404a9899238f83a08aaccfd4b495b7f7abfc12ee770dd25d4fd"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1456.jpg",
+      "pixel_sha256": "1df13dcfacb11544f16182f418c74a847264ed3ddd1ae9ee69d4bec3800b6bcb"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2838.jpg",
+      "pixel_sha256": "5ab15fca5eb03458635a76c1f398029017bb57192957f285fe29b57a238c82dc"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_2601.jpg",
+      "pixel_sha256": "068e3d6b9c8e45289e5bc223a833c4105d4799c37bbc629275f2cf854427f709"
+    },
+    {
+      "label": "Forest",
+      "archive_member": "EuroSAT_RGB/Forest/Forest_1415.jpg",
+      "pixel_sha256": "f67e0581f679f221c22a93833278abef945dfd7d9c74e92c3c5b03bae5c5cc7b"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_784.jpg",
+      "pixel_sha256": "29f014878ce0096c7b37e9d6a4d1011eb20ae638a4ca0920e7e5ee5d8cf46317"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_493.jpg",
+      "pixel_sha256": "b1b0b2b9004de4526717231e2cafdc74f1fb6d84ba50c64cd9f70f277c8a1a96"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2637.jpg",
+      "pixel_sha256": "4ce00f5c46de526704ca333a2cd338c718efbc3d671b38a1d797a13ab6ee21f8"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2076.jpg",
+      "pixel_sha256": "960139621da08eb7881148ecbf71677182477d62aeb2882fdc1d0d50fa2d7d91"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1397.jpg",
+      "pixel_sha256": "f1433f6f4927e1d5403d399c18bd8e758c2d9b7d2bd4735b1e4e76926a0cebfd"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2427.jpg",
+      "pixel_sha256": "7e25cef3b1c6f94caba5c407b536e8a960978c48fc6721a47288ace788e2b76e"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1892.jpg",
+      "pixel_sha256": "0fa66bfe9106dfd6b9d50704ad83a76f2dcf6e0da5d734dc61b7e7c61b2b1828"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_105.jpg",
+      "pixel_sha256": "6b72b3f9da79977bedc7f6d47d5d550c88af06e443d54ce71797c956db35b5d1"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2631.jpg",
+      "pixel_sha256": "45e787be1d9a56cacf80553482e4367054b3963d2398e997ce7c9fddc04945f6"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_206.jpg",
+      "pixel_sha256": "dd9d8df862932e41ab7fcba40edadc75fb60c45e932d02e3c68516604106065c"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2777.jpg",
+      "pixel_sha256": "7863dc7af7bb67a46d36ab5eecbd93a279c2c1e28853d479c1067201f84f2bc5"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2971.jpg",
+      "pixel_sha256": "307b1ddcc52acf6106e8e7c886c97ce346d2529a25e986e867c891b15b2348bc"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1171.jpg",
+      "pixel_sha256": "d606e318ffec61fc21fc214a6756cd5c3ab70b662c00742b0e2095e30146dff0"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_756.jpg",
+      "pixel_sha256": "4de6d26a9c8ec6e54ea448369b46ec6ad9befee65564c1e5976aabf91a11ae6c"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_523.jpg",
+      "pixel_sha256": "3a778bdf88c6adc6fb65c6ef8d8a2ba03b889edf06d7c84f6d9a72df507f25e6"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_612.jpg",
+      "pixel_sha256": "7f91698272ea96924cfa6adf1d1a08ce963b75c56305399ba83da878f152ff0b"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_151.jpg",
+      "pixel_sha256": "2193f82308dcd01c5c62965d5a4908716ce739973cce885868868714487c7d01"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1989.jpg",
+      "pixel_sha256": "92a1f8538e5914c993af887563737ef54cd51f27458dc5dadf39a763d6b9b3d8"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2268.jpg",
+      "pixel_sha256": "9fedbde154ca6ce58267c4b82e37b6014e6016b4d938aafc60f805df0c19ae03"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1661.jpg",
+      "pixel_sha256": "4796ca8bbfb635af482d3eb3eebf248bf0f8fa7dd698ae7d2487e91fe01c8357"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_519.jpg",
+      "pixel_sha256": "d56c1610ab5a3333e088abd54e00c93aaba2550a4d1c0ed4ddd180d9a890cb81"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_313.jpg",
+      "pixel_sha256": "efc007133574c4e2c76ef2fb010e4d43130d695aab9a316c0f98864ac984db99"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_65.jpg",
+      "pixel_sha256": "af8633674212f257b0d0efd7f65a378a5f910e9e261d89317712b580f3a17beb"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_932.jpg",
+      "pixel_sha256": "ae5e4dac33311c8ba8c1ab7a5be0c207c23798be7ffc2dc54b9a4640642c2b2a"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2225.jpg",
+      "pixel_sha256": "16ba77da22fabf4bb5259d4641a3695959fe13de5a5c826b87a809cabc4f1568"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2165.jpg",
+      "pixel_sha256": "2579d2856f30d41914d2d379286b8ec3a4827b770eb6e80b4fd521a5de9868e8"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2820.jpg",
+      "pixel_sha256": "13008f1b6b37bd877cd579e72d4d04dda6ad605bd0736b451f37df913f5907a1"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_243.jpg",
+      "pixel_sha256": "33644d3ec773e90750ab426a8a93dbded141b209fe44dfdb239b3aaef1c815c5"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2557.jpg",
+      "pixel_sha256": "d932a9e4d5a42e6cf7ba949e771f681ca14e34059dd16946ea80aa58528a8aef"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1700.jpg",
+      "pixel_sha256": "c6bfdbf02f1de7a7d325f6430289cd78969eaa80655b3b735ec51dc7c2508ad3"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2592.jpg",
+      "pixel_sha256": "3b6ec391bbe1096b051fa075836d77921593b24de8a5259fc2052a0362f635dd"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_706.jpg",
+      "pixel_sha256": "34bbb0dc7251e90492d2fe651bbead4e7c111c13df1cb7a6a4bdd19d21228116"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_458.jpg",
+      "pixel_sha256": "2bc8d5abe2f99c5302939378b4c692b6d98522ce47885535910e85e04d1c982c"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1483.jpg",
+      "pixel_sha256": "3e0c7ae4f8e14c596777f4be95cd2137ee8ca73a28c8d58fb769de0b624067a6"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_157.jpg",
+      "pixel_sha256": "1a08e8cfa4b1102ea15759bb8101b2aa2979a00a14fda8a2b191002d9d907334"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1903.jpg",
+      "pixel_sha256": "b185cb13876710f3f86a8c63d003f14e05571d9db991edd48ee3e4e693453fcf"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2267.jpg",
+      "pixel_sha256": "6abf0a7a13af2af8f00d466491bece8593dbbd0f32d27eb5504e6273b2f22749"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_140.jpg",
+      "pixel_sha256": "e330da3fa3f5fa7e26d4aa7de4c1ce01df1199993433e574da68e667efa940db"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1532.jpg",
+      "pixel_sha256": "1d0bbc9a69137aa33549e32a5c288762ca43b89875f9b16c5184a8355dbd28f9"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2136.jpg",
+      "pixel_sha256": "024687d4cbc1455432b9f61320966f78ebef480842da38181460201575192e3b"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_806.jpg",
+      "pixel_sha256": "eb89832a95eba2bc197e6d62b75c87865f5d40f43e9f8a6738d5f7d47e74992c"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_959.jpg",
+      "pixel_sha256": "19e0b5b5d5c2842bc0fa6ad4a485573789adff2cba215f8d30e3f676ba615f66"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1322.jpg",
+      "pixel_sha256": "523af1b5a5f15a655d2502fddc9e38a48944a1f31f7a16ebdfab73bdb9b1670f"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1994.jpg",
+      "pixel_sha256": "7f0fa0d1791904f227a1829cb478ba08e43b8af98d55df825e5415d14ae53be7"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_149.jpg",
+      "pixel_sha256": "07977ff6165b32302bdfbbf41880c7cc595ae58ab0c59b2870fc4b3f28e3b9d8"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_581.jpg",
+      "pixel_sha256": "f9afc96ad566622f851b99ea80ca5cbc4e26a751ea28e38a62e2dd3673fc515b"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_158.jpg",
+      "pixel_sha256": "0b1ed2469a07837d328de1c08eb720a8b177c22440947161c7c5c94d2ad5f19d"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2542.jpg",
+      "pixel_sha256": "9f3e41af9e193f6a5c2a221c72091bf03bdc443d5dc9bb446128065a07cc7ef7"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1463.jpg",
+      "pixel_sha256": "ff1905a0a13a53c1bcbc50d030083cb99c83af73f87d200c361dd8dbbbb52e5a"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1041.jpg",
+      "pixel_sha256": "a7e7ec12f663aade05dc2f09fd156b84b1e84917eec0afae9b743f65b835cf81"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2830.jpg",
+      "pixel_sha256": "3b59d77fc4cbaedd7043568289d7cde3cfe6a856ae423250046be214c44f3480"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1978.jpg",
+      "pixel_sha256": "ef17ae11fb2e6fe72f379e5ec05587425b8acc12322da15b98bcaafc33673d53"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_1803.jpg",
+      "pixel_sha256": "424d265527f4df1e9f6fdb3bb244737124e505994470f86476a29a972620ea00"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2068.jpg",
+      "pixel_sha256": "48512d488d8d7129c8ccc12119888ca2c8d4ba3e3bb7a6a6c55429998c6d34df"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_900.jpg",
+      "pixel_sha256": "6fc5fb767b65f7043dcd56c0dffd814cc680b45ddfdf1b97688e01ea04113350"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_864.jpg",
+      "pixel_sha256": "5b68112091610a3dfa69835164208bb4dad803e7cd0cc9a662e2d6501b8a1369"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2692.jpg",
+      "pixel_sha256": "5805317366e0c1aada14edae8d374286c3c495dfdf07f5a5bb43eef8dfd8c85c"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2487.jpg",
+      "pixel_sha256": "3392707c313f6cd09deb05d42213103f619fe49888079eee96d8d1e46f051d10"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2083.jpg",
+      "pixel_sha256": "c68abacc051aca7552f611da38982ebb026a64603c871f52870002d2cfd8f455"
+    },
+    {
+      "label": "HerbaceousVegetation",
+      "archive_member": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2661.jpg",
+      "pixel_sha256": "df9a251b733b0da020533a1c105892a3fcfee572df416322487799bd68ef98c6"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2359.jpg",
+      "pixel_sha256": "e8cb11b4073b0615d7c349e20fc36adbc1498caf45b10cce139df5f0ed330319"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_252.jpg",
+      "pixel_sha256": "5074400b0df2ac7054f5864e4293863161b9101bbb59a7d1d2ec3b580f207bca"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_706.jpg",
+      "pixel_sha256": "2b43c4a25e3fdb73f3b29e64872aec1e415bf07f7816c554e0d49c4fcc1d868c"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1575.jpg",
+      "pixel_sha256": "38f42942f059e86fcc821be884189c5e790f520c9d66ad84282ddf38401a78f0"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1287.jpg",
+      "pixel_sha256": "ab594395cde5b9c2b14c6bee96d4c71d8a0cd0eddada54d697160e3a466408ea"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1702.jpg",
+      "pixel_sha256": "3f5a9bf44b46d0b3e30bfaaa51faf5819d594ea4837b969bab10735c5ae085fe"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_411.jpg",
+      "pixel_sha256": "fa4b3b0a2340eb7e6ead1eb4c4b77010e119d539faf0594db0c4fbb8a729bd8f"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_320.jpg",
+      "pixel_sha256": "8c80fa0ab6c6e310390c553b15042c3da00ba4161f09d1e208306209c402117a"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_898.jpg",
+      "pixel_sha256": "8c606d235110536fbe6643c64017af10769743916fb7a6aa21b559000b372b1b"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1282.jpg",
+      "pixel_sha256": "6c370b4ec31addaffaaefecfd25f04a0eda9ed3ff90487f5217cbc3048e6923b"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2057.jpg",
+      "pixel_sha256": "2e9761fb97722576b8bfde4f47eaa74b50cf2444125bd77600dedb398dcd0c10"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1996.jpg",
+      "pixel_sha256": "86590d1d201483590faf2df0736863b23a9d9df34ce88971a53a87373f4372fc"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_23.jpg",
+      "pixel_sha256": "5ac8af3c6d586a43d4297e14a7278d71fe370e0e77361ebf458e504db4ee37bc"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1134.jpg",
+      "pixel_sha256": "0009320eea15d325db5910944165553e66635ee435500428e3880d77d98078b7"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_352.jpg",
+      "pixel_sha256": "aba07840e4388c2f11fea12677a104c1a5fe684771f6e57ed36447f71b18bb79"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2188.jpg",
+      "pixel_sha256": "7db7ff10b48dccb5b6ba032c08a069990079c70a430790a0241f46bab2a5e03e"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_652.jpg",
+      "pixel_sha256": "733b5aced7c69c6481fafd8346fe2f75438d19744f593a6a4a8e2053ef7cd9d9"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1839.jpg",
+      "pixel_sha256": "e4f111b2894e1f88b2f9635247043bc3f557d44c5dc17a3383eb091ab3220106"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_110.jpg",
+      "pixel_sha256": "528ca87f8d163187c442401fd3f9a19f21bcd0768229449c0499789f580660ab"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_9.jpg",
+      "pixel_sha256": "35cb1be57ab4f7e2ecb04838d8a539971860e460275b2cc7204dcc17205d6bc5"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_209.jpg",
+      "pixel_sha256": "ea9e8f5b0db6b18688fedc95e94f86b40e19f198371dbb790ce8ebade164c8b9"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_906.jpg",
+      "pixel_sha256": "35c80d780404bcae76ebe3769f712d970eced90dd8c8937b19b1b327e635b633"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_76.jpg",
+      "pixel_sha256": "a539741857cffb2cb700ddb88f052c5acd3d3d82be429bbab75276c94ecb4310"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1113.jpg",
+      "pixel_sha256": "e8647bda98f190ff9948f605bae733d45620af429840dda3774407c4f540de58"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1477.jpg",
+      "pixel_sha256": "29d881018b845ce8b7f7cee86c7d6f02cba01c178596c0be4f883f0b5e32ddfe"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1248.jpg",
+      "pixel_sha256": "1c4dc5a950d99fe5ea5c497ce509eba84f9fb3f1b2fe2661bb991efd8daa4f89"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1164.jpg",
+      "pixel_sha256": "7a298cef903b8ce1fabc293d0449a3390ebbb593e721a44b3b439e3c03665d53"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1798.jpg",
+      "pixel_sha256": "3481672872ec0c99af09338e3c5b0453481b31d41edbfc98aa65446a3685376b"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2290.jpg",
+      "pixel_sha256": "b8bc4f666acef111b0633cf5359884fb2be570728d4dee3dd4db0ee7fe0c8d39"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1548.jpg",
+      "pixel_sha256": "d409cabe75807223d5556468ca48f56ff0ad41752335bb8e2d110bd37b97cf97"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_206.jpg",
+      "pixel_sha256": "cdec22228459ddd3a1bc9ece8b1c7327f830fe522dc2b3989f03988c57d27911"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1330.jpg",
+      "pixel_sha256": "ec384e861842e3bf3ea2a00f7d78e2d7ef46f2206080be59566860e6e2d16bc0"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_907.jpg",
+      "pixel_sha256": "8347a2250efeca563afd99c78d29ad38c50603062ffeb1b2a513144aa3fcaf6c"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_168.jpg",
+      "pixel_sha256": "b01ab73595093250e1c2bfc9dda58f9d71d3133349c1e1d2cf7375a998b5db6f"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1803.jpg",
+      "pixel_sha256": "0d70692bed981d2e716484946dc745f03338ea8634232c8b8ebb646dd5b1f954"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2458.jpg",
+      "pixel_sha256": "8761a83894b73f12bd24d4f41d55f70e73ff0667473b243809d10b8ba736f7cb"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2417.jpg",
+      "pixel_sha256": "4227bcd6ea8b1b8511f656bb01b0114609adce9bbcc24995f4c1579767fb8708"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_259.jpg",
+      "pixel_sha256": "21c1c256d9ac26e347af0f9b425d8bdb00c335a283725831ec4d268f51fd1b02"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1453.jpg",
+      "pixel_sha256": "e3914ad2abfa10b55559220120777b1b184ac10dbfdfa4a737c9963dc01b6478"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2364.jpg",
+      "pixel_sha256": "089b21547418e72d7c23c5a0fc202f4c6a1c2cef55508d3148b8b1618d90bfa2"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_424.jpg",
+      "pixel_sha256": "2eebae827b26b862038a1536ab90ade5529a61abbeebda32097d5edab4579060"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2248.jpg",
+      "pixel_sha256": "01425015c06642203aac7a4d41db4c8f853ff69a4bfe80e83bcda35351e52741"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_932.jpg",
+      "pixel_sha256": "b6e83b7ae55e95cba26085bdb8780a669a8fa9e659413bfc5545882d702bdff6"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_555.jpg",
+      "pixel_sha256": "7e654d903b7d3aece181c49e137d30720577127e4e810d53f0c371bc88cae8d8"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1692.jpg",
+      "pixel_sha256": "479fd11f2aa6d22fb062291cbec1f4705a8229ff45f2cba48dcb8d9284ae0e10"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1688.jpg",
+      "pixel_sha256": "f63fed86b332f05b4ce39003d6fb04fcd697997e1da4f358a82faf6a4778d542"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2011.jpg",
+      "pixel_sha256": "73cc360b3c232014a09923ce9f4563765efdfa185d1f3c46271de4883b8ee306"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_2294.jpg",
+      "pixel_sha256": "7c6622b0e0707bc03941a284352337f56f711573435ae524d00281b4fa652b73"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_227.jpg",
+      "pixel_sha256": "4ec499554fd602a0ce52e8b3d012fa9b7218aaf410040877915f8339d92d5315"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1709.jpg",
+      "pixel_sha256": "4f8014daf391b2126939b8f4da6b593f705c20f9e5eecba8157e560e371912eb"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_511.jpg",
+      "pixel_sha256": "0c05b3a7bb97b3de7f96405d7184cbe7e4d830deb2c994e75b41ec6b05fcc594"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_56.jpg",
+      "pixel_sha256": "749fb2c1e6128249a5425ed30083ec99c4d605cabf9c8a2e075ba6859af3b666"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_651.jpg",
+      "pixel_sha256": "a6db2b543779e75225bcd9ad203fec0e3a2ee88a5c378fb5113a5afdd5cc3fb4"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1087.jpg",
+      "pixel_sha256": "f6105e6dd246a2ac69b5b5c6c3ef2344b6dc57139a93b4aead79b56688290d49"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_1.jpg",
+      "pixel_sha256": "92b477e228764d3442a886e1faad6f1bd0e1b814670acb2dd3d5a31cec0f3db9"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_416.jpg",
+      "pixel_sha256": "6d5b4b5f67c218897760a01a670a660a09113c3a4866d688ae21b1a3cd9fe094"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_774.jpg",
+      "pixel_sha256": "8dbfb24295492d3e1cf22adc7bb325b2c50f92b2cb8a0d80d624075c2163349f"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_143.jpg",
+      "pixel_sha256": "06c49fd2979e3013b17851c342b4a41d936e182ccbe64c348f1342628d86fddc"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_378.jpg",
+      "pixel_sha256": "13cf7e73665b1b5f1d6f6878d65ce49bf9bfee5b86f4a3e974885f7952731875"
+    },
+    {
+      "label": "Highway",
+      "archive_member": "EuroSAT_RGB/Highway/Highway_65.jpg",
+      "pixel_sha256": "27e2bac731c6d5068c548e7e73739f3dc78a9816aed16b68ad10cc747b77ce2c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1323.jpg",
+      "pixel_sha256": "af81eeeaed7d5c83d2d47fdcf3e077271f179e6e15e5ae9bbf57cde865f0fe68"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_544.jpg",
+      "pixel_sha256": "a1ad4714ab242f063a354e82bd5df9e276d925871d4fc3691da4b0205f3ab2db"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2243.jpg",
+      "pixel_sha256": "3cb9a55cad71c31d72ef7c432a841fe9d9a59d76d3871da46a27d44798e8ed90"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2255.jpg",
+      "pixel_sha256": "826b86606138a11488ad8585c48f47cd24e42e7bd69014281ca6a3a9152335c3"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2496.jpg",
+      "pixel_sha256": "b67b08392900fcdfb0940604f598843a3a6abe5ae02680627672e8460a94244e"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_942.jpg",
+      "pixel_sha256": "a5f4e841a83c5ba39f9ec2cd95b2faca9c6c8d994dcb21d314058e3cfbad6f1c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2352.jpg",
+      "pixel_sha256": "772bbcec99c20b17e346c02782d99341db746de0b0dffefdd204c57d13e58c36"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2416.jpg",
+      "pixel_sha256": "120e79bd2430e4b8761321389ca4660d784b1636c7d48576ed3cf35c75422810"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_980.jpg",
+      "pixel_sha256": "7f5b8fff030814d8d798b846fce44fa4a5ff3d03180d2adbfe3f43e1bab4781e"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1087.jpg",
+      "pixel_sha256": "5c0c0d33bf75dbb05c2bb864a71eb0bd0ac017df48bf4cad848006c80ce9753c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2378.jpg",
+      "pixel_sha256": "fb5ba665ab8f8caeaaba858827d524f0e038a0e24958f31a004f3e3df355a407"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2085.jpg",
+      "pixel_sha256": "1cad9537bfea9cc9f8d94527e956e4899cecb1cf75a679bfc506a8ad0c512a2b"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2030.jpg",
+      "pixel_sha256": "d58bc4d8ab936ca8904d38effec650b087f297b91ad34a9c32ef97968bfb430e"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1015.jpg",
+      "pixel_sha256": "139681274738a143486c6d888c04966b80106b97b18b63a649b93d9c2a2777f9"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1129.jpg",
+      "pixel_sha256": "85cbea5996c106c5aa8a4474731ce3c5f85603c79be9f4d3f2b9be52278d4d3f"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_113.jpg",
+      "pixel_sha256": "04485d3b8a7b8b46760bfbe3650d27c68c51099b5e439f0feb0581be1987ae9e"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_862.jpg",
+      "pixel_sha256": "4284c82d2e25518198a4e74557286c0f985302f9b0a23c6ee74f737665c2ebd2"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2433.jpg",
+      "pixel_sha256": "d9c411637200865028be15e2fa5de6ffbdc9b9e6ae46c141310665f00414439f"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2261.jpg",
+      "pixel_sha256": "94d14f4880a591cdd0c29ebcb28924b141e3e3b359391de7cd92ec53b5a8d9a8"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2492.jpg",
+      "pixel_sha256": "006efe5be9fa0ebaf42bdc61d97e1268da560d2e632381c56ee1c5461ce1d17c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_803.jpg",
+      "pixel_sha256": "ca5ae17d189ee3422713cec51236f4df58e0e90e9764cde3bffe52aa6a5fe704"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2206.jpg",
+      "pixel_sha256": "a5833beb43238b687ab7ac33d7fbfe6050e4719c82dd1c8545afed79f96e3828"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1891.jpg",
+      "pixel_sha256": "9cf8c55c510897bef54c5dd7dde8c35fb1595f14092bed846ee0416bef5904d9"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1136.jpg",
+      "pixel_sha256": "808018a9d2217311bbdce6670cde29c96a9a6657127c18f1b792529fac5a0f87"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1301.jpg",
+      "pixel_sha256": "b77f45959a6fc995bce791106d3d3756ff038109bbb7f826c5aab1a8e6ff0247"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_883.jpg",
+      "pixel_sha256": "43d41f7f25072d62f910cb9744a924f7992920bcee4a3934c96f535ba2b9ad96"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1736.jpg",
+      "pixel_sha256": "9f3b59ef2f6361186c91ea2fbc9152ee8c8a71f0349a3b71a782653a64d1bed1"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1021.jpg",
+      "pixel_sha256": "e257bf88eded8ed8aa965df1beae85e220bf18012d50f696c93a040fdb4ddc94"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1860.jpg",
+      "pixel_sha256": "afd52582506c0b05dde22ac9848a3b90098d5b78ee6a91aa8f52099db23035e6"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1525.jpg",
+      "pixel_sha256": "44dd3421857384c00290446ec2d3ad1fa8a7466946d374b76735adb2287d834c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1852.jpg",
+      "pixel_sha256": "21d95bb2d967c7e04dcb35c9dc3bfdcb2ff086530419c4a212cdbc28152d25d0"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_897.jpg",
+      "pixel_sha256": "23f7f00808f51b6aa9a0c063f6275d2ec6c18f433a44b2465aad18176e8428d2"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_763.jpg",
+      "pixel_sha256": "fa362b5e2528aa8253c24541997e9d371f5b968fec90b8d0d6ce7b94ab626a2b"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1139.jpg",
+      "pixel_sha256": "65f3818bba2b9c3dd4d4c4a36d0984235efc75a68c27ac786a89aa298c80d4b2"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_572.jpg",
+      "pixel_sha256": "abd43425d94af8098879933f63b398749fef5c38801fc5225ca0744ad4b66783"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1047.jpg",
+      "pixel_sha256": "798d93fa0d27f5c1ea4f7a7d15651ef0b3e06f34f28786320b674c98de4cb1de"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_925.jpg",
+      "pixel_sha256": "6375bebe4d6ded8bb826548f0f6225cfaa3695877e48dd098a0b20dfaaaf0a5f"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1023.jpg",
+      "pixel_sha256": "f5254969cce69d204717acf9ba0ff065c2815f00e531fa18f3871a5ef4d3cf50"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1394.jpg",
+      "pixel_sha256": "7133965f7b59f7e0f87e09718993680dcefc6d261213fc0e2288326b0a203440"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_354.jpg",
+      "pixel_sha256": "54ffc980849f626148b9e208b3a1b984378e2804a31e570606fe2d2f40d77115"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_30.jpg",
+      "pixel_sha256": "7c6b1d9efab573169b1858a418b7e333b12b719f10794a42e8701c19f7527d9d"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1215.jpg",
+      "pixel_sha256": "7b7d625202896f565ec64d6f45ac417ca5cfae5b110602b2892821f466b8a7ad"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2294.jpg",
+      "pixel_sha256": "c1ecccc393310a99a0d3928cdb3480d72341ac492736629c1ed1b62817efdd02"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1285.jpg",
+      "pixel_sha256": "c3cbb8e796ba1c71403f780388aefbf04bd737e241ab8636d3b3fe2d8f9c8fea"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_7.jpg",
+      "pixel_sha256": "f429afd43a2a2dca4f3841daf9f0602e3648defe2238535006fd19c8f8e95810"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_462.jpg",
+      "pixel_sha256": "dde09f1822b9d1105957ae32248eba2eed727fc680e3fd02249acf83d003bba6"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1910.jpg",
+      "pixel_sha256": "5809afc52dbd244dea1d30cd85b5979b22de5750f128ecb9016f51b4aaeae43b"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2422.jpg",
+      "pixel_sha256": "b2dcf9e5b2372381663416664740f020c58e67ca7ccd363c34965a679d594d37"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_939.jpg",
+      "pixel_sha256": "eb7a1a62d774666bbec157569f8702ba44679da39a6c167c45426fff477d6da4"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_255.jpg",
+      "pixel_sha256": "9fc4cb567fb0507ff5bd06da59345e685daa77773260895a45a2d1a32752a45f"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_611.jpg",
+      "pixel_sha256": "5a2d58d73284ebdbb50bd030337a2aad13df5aafacfd7b1bf13fcfdc03f7879a"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_309.jpg",
+      "pixel_sha256": "7f2693da1d5d795f60fb2735c96d9a17e0c7e0f0459c1ffe65bc9215281a6e10"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_560.jpg",
+      "pixel_sha256": "4624670015ee9157c62b72714f6beda48bc2c7b33f9057fd6fd090358a86027c"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2481.jpg",
+      "pixel_sha256": "b84573402cd3b784f54b8312d1b55da7301ea2b0363f5e6dff2fd8c9067417d5"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_918.jpg",
+      "pixel_sha256": "d6c6a1ee0ab79ca4a16531ab76364f511b8b3d0ede979260fe8dc9a0926c55f6"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_423.jpg",
+      "pixel_sha256": "2eb8d6aa9bc0ab711291249af0728705b96d9579bb53c0e6a9432bf6d7193776"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1682.jpg",
+      "pixel_sha256": "3ab29f43d9a9e8c0321cefcc70b1423cf0212cc196814d9b33935505c2932736"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_2463.jpg",
+      "pixel_sha256": "4a0bdad80eac648eb668a51768f17aa48853b0f57ea7c7bab294534bd87ffe41"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_1975.jpg",
+      "pixel_sha256": "37270a7232cb781ec25a688afb6b6e86d171985fb84b1d54b03b0a69211afdec"
+    },
+    {
+      "label": "Industrial",
+      "archive_member": "EuroSAT_RGB/Industrial/Industrial_848.jpg",
+      "pixel_sha256": "8535340397fdba9535f03113779b75dbe75cd1c1b8992c64da4c851d912f0272"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_150.jpg",
+      "pixel_sha256": "17bf061578f3c9e1df88d1b0edf1d9477dba538dc21032d9751d891c5589117e"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_198.jpg",
+      "pixel_sha256": "a4be01f8a59dd3e69e26d3209e342bac24d0fb74328384f43be4b7acb5920fad"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1186.jpg",
+      "pixel_sha256": "96cea897ed34c194af9845b39ad816e38cb2f77579d3f28ba7e57723b5197ef0"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_221.jpg",
+      "pixel_sha256": "658127362b5b03d7158dea45da262b1e2c25a1253cd725c7a764d668247610c4"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1584.jpg",
+      "pixel_sha256": "cd0fa9ee140c4847f173f748b950eb89d4e69c4e1a15819f506d2e09530035ac"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1830.jpg",
+      "pixel_sha256": "e62ae91f0630dd6e096dcf58537f377f0d70b0e408b44353d128c358a9cbea44"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1896.jpg",
+      "pixel_sha256": "6692b42e1520a93ab4369f14da5c2869a44987a0313e2121ce24c761cac468d6"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_239.jpg",
+      "pixel_sha256": "6547c45f4a6fd5a8504a9e611e73749579e058758513e1378586401d029c0612"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_48.jpg",
+      "pixel_sha256": "508e5c54545961947d6005ed9af47f53f21564bb10be1ce24dbc33cd3b350f0a"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1774.jpg",
+      "pixel_sha256": "a3915801a0ae81c21487fe9607a09a40a7e6a70d9e436cff94ce3fa18e0be322"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1960.jpg",
+      "pixel_sha256": "3f04fe6f6436aa2cda33200f0c2f8de276283e061f425b2b92c6481f594b2cca"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_904.jpg",
+      "pixel_sha256": "2074ceb8958befbe94ae62ac937d0395899f1324b5de2e63ebc5cd96d0ebf143"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1653.jpg",
+      "pixel_sha256": "22edb1873a8b5cff70666f95da266c19464835a2a394a5f46a3e6ab5950e40f3"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_299.jpg",
+      "pixel_sha256": "f525563c333bc0f7b13582f425feb320384c0f21a128021aa286aa8f516fb5f1"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1079.jpg",
+      "pixel_sha256": "1a9d9897dbac632aa88f6185b68c7199d3e68a238a3290e3a98ab199f4b10ec7"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1436.jpg",
+      "pixel_sha256": "7141fa425b41334249af8a91ef83c52ef2468e8d595adba59a33bb0fe8bb19fa"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1009.jpg",
+      "pixel_sha256": "855a4e4db69419c60474a5b9d9e25dd1b4f5c4c94658dec917ab5d7a01ac5347"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_574.jpg",
+      "pixel_sha256": "ee632905fd2e1e9f4d5984688f296b992e593226d6af762c72a0f076cee00031"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_15.jpg",
+      "pixel_sha256": "62b935e3daed02daa2c84eef4f9a0d7648e8a1b38a61641c0a6e1cc0b683affd"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1719.jpg",
+      "pixel_sha256": "b4ab17a587664acde54c8b71e55e3b200dc590b3d10e54fbd16b269a768c2acd"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_143.jpg",
+      "pixel_sha256": "b11a80239f1e3e98a82b032efe7d4b0ed408de97fef0a51948429e3f2064896c"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1488.jpg",
+      "pixel_sha256": "04fe3785e5a4cac51dda9cda1e2dc7c22624041bfd2e60446107eea42cddbe9b"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1630.jpg",
+      "pixel_sha256": "0cda302eb69545279ab9a97a069425bd265803c11644b1e82dc95936138d9224"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1041.jpg",
+      "pixel_sha256": "af7b2b44dbc6cf568567bbbeca2810a4c2ac612b763223c325fcf78543d0a9a6"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1826.jpg",
+      "pixel_sha256": "32ac4efdb4093e424a4d0eed31a394b386ad57d7056d97460cc507151ab00e4e"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_183.jpg",
+      "pixel_sha256": "1c85afbde3273ef97dda98d37fb56fa094f8c5848dfb1469ab08caa1379dc2b4"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1959.jpg",
+      "pixel_sha256": "dd2fa34cdc810662adc3383da297c40c902a3f4ced16a7b536b7dcad53f86dde"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_475.jpg",
+      "pixel_sha256": "1897df0775b16b602f2c2efa6146e66abb3cf8fd04f440b7a72076a43d66bb16"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_646.jpg",
+      "pixel_sha256": "94d34638d2ab67b875f3a69bfc7507656207f6fe78d09dd988b91833f529a513"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1559.jpg",
+      "pixel_sha256": "e4d7f823dc7f508e0a1d0b7298ff48fd9b0dd778a5c3978d166309e1d0c6f955"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_411.jpg",
+      "pixel_sha256": "6ed1edc6b58f646554d91f0fbf974f47f70eae480ebee0306fa7851f7226d1cb"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1020.jpg",
+      "pixel_sha256": "3ee2554d87e8f99e6fef19248873cbef15839a031df48334c9dacb1447742d26"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1690.jpg",
+      "pixel_sha256": "285a067b3678776d965d4e7f4dff54544856a7b8da2faf8decb781cb62c85ebf"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1013.jpg",
+      "pixel_sha256": "0432c0c8d1af6f40e83348e1ff92a86c5fc8e485556d6a3b2ce2d36bd48ebfdc"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_645.jpg",
+      "pixel_sha256": "958ed637ad96a1f3d2ba3702d487ed6e8fb8aaa7401756914642b210caeded95"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_570.jpg",
+      "pixel_sha256": "8f08dfd294243eead20efa4a96d7299948d958ffdcb3a619afd6576cf3b790ed"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_763.jpg",
+      "pixel_sha256": "798d3d50b5cc43a4cf575d2905629f7db8bfd3f4fcaa56d12b680dbe2bddc93c"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_591.jpg",
+      "pixel_sha256": "4cb76c4d2c9e3fb8e5f92e1d975969cc30b845e7e91bd9494c23f0c099af4581"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1384.jpg",
+      "pixel_sha256": "a2aa7ac4903fd9835a02df9dd8c0b8a1e164d399c035250101c4fce5111378e7"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_877.jpg",
+      "pixel_sha256": "689ebcc0d942f2bf66a0092f2bed070a889da6ba14f18e15ba34e0b97a402d46"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_232.jpg",
+      "pixel_sha256": "e6c9418f221fa30948aa8200f2275abc3670093c4823ff37b45abd29c7c3d5cb"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1110.jpg",
+      "pixel_sha256": "53a4e76caf17ef201c8b15954af4b0ee626d6ccc61a8f1a029fa24c9fef32c64"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1059.jpg",
+      "pixel_sha256": "91f52840f0370d97aa3c0223fae31e246e449146d8fbefdab38a3808057797c8"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_2.jpg",
+      "pixel_sha256": "720223e2dbaefcf18171610654f71dd89fb228490dcf9fb0588ad5199e6ff48c"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_749.jpg",
+      "pixel_sha256": "653cd5a836092e43259fcdc6a925f85ee248268a7e5b2f657a635a57b9df7219"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_247.jpg",
+      "pixel_sha256": "b5f2a5475d7d429ecdd1768384c23508b3d5dea2643bec387be9df7cf0209918"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_99.jpg",
+      "pixel_sha256": "08083a1b9215ee0d49bdb804c5d7f74ebc9cdb8f110a5f0f84176ccfa6bcc7ba"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1230.jpg",
+      "pixel_sha256": "b2627910cdf1ac86d4d4807da7ff3fcf3b5453d2f76e0890badd809a2f5bfbc3"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_340.jpg",
+      "pixel_sha256": "e6149293cd4de83c251cbd45cf75a16a3db476e9a6e2ba0b1c6610aab8c23011"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1339.jpg",
+      "pixel_sha256": "8d222bb7917f8f3c4457bb8df53f54a495358e87562ca050d5cfb7e4b48b80a8"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_747.jpg",
+      "pixel_sha256": "9eb89ee12ac30f4f6d33cf471cf8ca779c5433c91699fba68c2c524909f3b6bd"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1085.jpg",
+      "pixel_sha256": "33c357d2ba160ed0127636a9a9c899abae789c3babdb7ee3ef87e058911d85cb"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1994.jpg",
+      "pixel_sha256": "3787ac2e20f7783e81faad47903b984a704b933b4b815ab83c95daef6c0f88fe"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_479.jpg",
+      "pixel_sha256": "3b300e192fc6fdbb235d3ca3290408e651647c886970f247636e0af03cb3511a"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_791.jpg",
+      "pixel_sha256": "04fff73bc01ad7f7d5809018ccc2a9c8e77401bb25ac899b484fafe7ad1fd587"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1505.jpg",
+      "pixel_sha256": "183fb2d92e38dd66068e7eb3a8b42126774a2687f4eeaa2e400f6b3e3a9e99ca"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_371.jpg",
+      "pixel_sha256": "bf45ffb4da54608e2c502bbd807c79df75ce81b3f0b132605baa29fc14f02a36"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_833.jpg",
+      "pixel_sha256": "35aa4759bed00f8414231eb5a68faaac3f402bacff4fae6351ec6b0f53aa92a5"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1471.jpg",
+      "pixel_sha256": "a529e823600631669fb02e3bbda3dd9ed0b0df25d17f386a27c56cab6813f942"
+    },
+    {
+      "label": "Pasture",
+      "archive_member": "EuroSAT_RGB/Pasture/Pasture_1158.jpg",
+      "pixel_sha256": "7a801175a0bfff0c0fe82194f3af4704ad6ff231381b5925e3a0662b1a5b4886"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1843.jpg",
+      "pixel_sha256": "1889237f76399788c506f64dd2e22471afba4edc94aa7411424fbaa575407b9e"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_775.jpg",
+      "pixel_sha256": "3af0725c5399a9323cc8a0fe33a84d7110055db7012ed5385a71d197fcd243f5"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1202.jpg",
+      "pixel_sha256": "61c2142c34d473871b57e729e853acd45659432d72be93c0901f3aa8e110b328"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1590.jpg",
+      "pixel_sha256": "6ca3929cf220cdd26329fe76525b6829f0e9462fb6b285cfb62b43f93438fbfe"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2260.jpg",
+      "pixel_sha256": "20103cc2b2f09582bc68b293ae70ea221e3b8d94b488f27945a4edfb57f61896"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1222.jpg",
+      "pixel_sha256": "f0d2c97166f2c7c32077f030584f38f8e364f7a3aba9935e726f8205b396607e"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2396.jpg",
+      "pixel_sha256": "411750f01bf0c0eb43413f83b0d422d8c51b29adc04b1d64dc68e25d4bca1a2f"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_308.jpg",
+      "pixel_sha256": "194212f10aed1c4ff87630874ce15df06371131a1faccb7e590103b640400ca3"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1144.jpg",
+      "pixel_sha256": "139fad59f88796f36700631cbac330383d54f64751e53c50f90712380b765248"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_657.jpg",
+      "pixel_sha256": "eebc69747fac07b18072a49d132c2b79e849248fe7d0ab2798048da0f1a662be"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_495.jpg",
+      "pixel_sha256": "95dec68f3dd2db21e9d605ee2efe91e145f2816c4202cfac756c8fd528a383b6"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_124.jpg",
+      "pixel_sha256": "0cf5f2e17797e226d2fea777da6570fa1a5dee957ae29fbb564f6dfd2c3f5480"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_510.jpg",
+      "pixel_sha256": "25359f4c4fba08c1743523a6e0e3f751e2d6c319f33b6cf36143c2e94c3eced7"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1614.jpg",
+      "pixel_sha256": "a81262bb584a38d2697d776d72abcce7f43c4d53a4833cd716949151f780b10e"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_547.jpg",
+      "pixel_sha256": "14b53722f78f478df98ec46c1e4fc867a7333d0202c4fb8578508b79e7325028"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2262.jpg",
+      "pixel_sha256": "ab9154ff6e71521ef458967438711a901e5c70e541e64292465351b239561211"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_168.jpg",
+      "pixel_sha256": "ae91a100b362f3c9497b3e3df792383a454873447ba534a225b12be075945fd3"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1057.jpg",
+      "pixel_sha256": "cec2ab7670f5af8e8f1e673b56306cfc7e3d022d3273ef088328a24c1737a396"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_134.jpg",
+      "pixel_sha256": "7326cd00269e244d0c568c36b12bab8f199e8ac362d1417d186b108ba006dfbc"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2363.jpg",
+      "pixel_sha256": "375e8101dc00c8bff2e443392d1f80d9baef4ee86b49452d9bccde76f77d7b52"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_980.jpg",
+      "pixel_sha256": "c12fbc0c6abedbbcdb7c12a0260e0947c53c709b887dcab3be8eeb99a7f31934"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_999.jpg",
+      "pixel_sha256": "79b29e502f29a45f72f471562f9d1959a0fc92db495a1b87d13c2cfc2ad8257d"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1358.jpg",
+      "pixel_sha256": "9a64579393cbd566abd10f26b280f7481788daac07ac5158f5e1b687e6fb72ac"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2327.jpg",
+      "pixel_sha256": "5bc234e7fa195ec35bc744f82ccab07932d4d56875dd01896b4a80f78f3fd83f"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2133.jpg",
+      "pixel_sha256": "c91e66f55d5909172ed083a3ea7ac46603ab81069fe6e1f9da7137dd05176477"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_176.jpg",
+      "pixel_sha256": "2f23f0c7960942ce8f2b67cbd045d629bf48be2cee83e0c5be8361bedab26a5c"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1023.jpg",
+      "pixel_sha256": "888401b0c7710b94f0e0104709786a8f9cff89d423ec60029a42029dfbe566a5"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1949.jpg",
+      "pixel_sha256": "7aa2e3822143cd463a3dc6c5834b8e73f2c063423b434917523ef41c9a9ed8cd"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1696.jpg",
+      "pixel_sha256": "619a701884b7e7a6a4d316fb03ee818ae90b7e64d2f8c719d944439fbacc5768"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2121.jpg",
+      "pixel_sha256": "96de9dbbe9a7078fb2c8921df9b48fffab63e1e53a80abc591569e1b2202070b"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1265.jpg",
+      "pixel_sha256": "e47e1f919c5214fc1475054042162ed92024d6e48bf674157e05007148d5cf3c"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1847.jpg",
+      "pixel_sha256": "8b09229d945003eac7b3392bc1a59ce09cd40e6f562365bab9337431dca0ed29"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_737.jpg",
+      "pixel_sha256": "63e6f08c4aff87c954688b92173fb1d07ed610b024dc59d8d14d5baaf8986385"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_541.jpg",
+      "pixel_sha256": "aa6d2b9efe45236d010f875a75625d6f595c461f176eb267560a6f26fdb3c7d3"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_464.jpg",
+      "pixel_sha256": "25719233c8baf3fe04ca9e6026ac317b4aa8e820a58dbd308680033c3fc9c37b"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2400.jpg",
+      "pixel_sha256": "2defc37888a99ca7bd0f4bac071c7832773fbec04c8358e5522613ea5ff4a400"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1437.jpg",
+      "pixel_sha256": "97c2c149c42797298e4b38bab4a2cb920e3c672c8511ef31fffef5d98682807f"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2414.jpg",
+      "pixel_sha256": "4cf9b495db9bc11c5b0be914e13d67ac7b17818a50118d73934b5782c179ad53"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_776.jpg",
+      "pixel_sha256": "bdc3fecea45af18a7f20bf741a517bdeb836d83f2e4f8111a820b94ed7ae1865"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2051.jpg",
+      "pixel_sha256": "2ecf9bb46ec79557717e7178f397c0e1cf401a29a672a0d277e716884309d4de"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_936.jpg",
+      "pixel_sha256": "c3318417265bfaeeea5a0484d2bf9705158960c3eb9cbf70f894f6e059725b28"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_219.jpg",
+      "pixel_sha256": "39d71f5f2749d5dce849557f6a24e1011d392d7a2ed5767c88563e68375f337d"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_125.jpg",
+      "pixel_sha256": "7d6f302ffb46ae0f631b6b6d3b7b3cfc0af9684b33193587f0739d657f1589a0"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1242.jpg",
+      "pixel_sha256": "51dbe388d1a895b1802fc23e3c5e0e569e41804eb19d9bafd0d038380dba1695"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1062.jpg",
+      "pixel_sha256": "637d5d80bbdf98f6af107d3d271f2e698d23161b615dbca5c43d3753ffbba97e"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_40.jpg",
+      "pixel_sha256": "21d95a0ce2c376e8a1fd2b8027cad0462c038bfad75df190eda25591e0100638"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_900.jpg",
+      "pixel_sha256": "8c6ad135434829974fa2f87f29ebbbb93e97c0c294a83d50190ae37e56a029a1"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1501.jpg",
+      "pixel_sha256": "22c394e7b8176393622393a29f0bded6536fd58f217a9b1b79695e1c461c2f98"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2279.jpg",
+      "pixel_sha256": "ae1e52319fe2d94ba693def0554400f346cb4bce99b7629b193e76d6d1406db5"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_661.jpg",
+      "pixel_sha256": "e7a58d2e575463fdc01ca675c16a052905b8ac16a12fcc5d9873bdbb845a8539"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1219.jpg",
+      "pixel_sha256": "d5a0ee225da0baf2eff0d3ad767305498d50b89e095eb5c92ea85021fbd2aa99"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1689.jpg",
+      "pixel_sha256": "4678276ab488ad6f9357502b68b529d1a5e7729674661d83b172eabd0ba4ae85"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_2365.jpg",
+      "pixel_sha256": "c9ce10ab299d2d10c6da6458058186dfe18a2b1a5897f4bffbe4ca3769cd08e5"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_161.jpg",
+      "pixel_sha256": "7bf563fab2ac054f2af07679ceb4592c6e2a202b6937af71bf6a0ba6e018b35d"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_684.jpg",
+      "pixel_sha256": "043b997f31baba83eceafeb5b83c38dccabe553f388ce6f2d49297b824a5d870"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1406.jpg",
+      "pixel_sha256": "c6b1156fb138a567b23c5e9b3545960939c7dbcec55cc416c2f6bd7931eebd45"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1684.jpg",
+      "pixel_sha256": "56312ba2d8585b9c197148b13db26ba209582d25fc946a3c7dc9f406fcb86a4e"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1342.jpg",
+      "pixel_sha256": "51dd6cab8794ae588697d56589ee1eeab0afc804e4617eb7cabc884c1a3c79c4"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_949.jpg",
+      "pixel_sha256": "9f39827777ae34eebf1b0e99a9238cb2903be56507c3e0ff8b1fdca423f95f56"
+    },
+    {
+      "label": "PermanentCrop",
+      "archive_member": "EuroSAT_RGB/PermanentCrop/PermanentCrop_660.jpg",
+      "pixel_sha256": "4259d467aae75d486bc58aabe03b5b79ed0cc1179f2651655bfa9e67d9a9eb6a"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_932.jpg",
+      "pixel_sha256": "ce042dfd2f345718fc5af9b3bc5e99d90f43bb6f912e0c4d343378103f28ea71"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1664.jpg",
+      "pixel_sha256": "ea624dda8afa7dfcde702f4385df9d4e81bfa78d3d886763ec44ea250357fc89"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2299.jpg",
+      "pixel_sha256": "48fbce2d3628b241f54951071ba51bd68a5738dc8041fa3de9f2d700804aabfe"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_781.jpg",
+      "pixel_sha256": "b30ef2eef442b259d5ec0e2bb651e89ae3b94699c0533fc604a778ecd4dee7e8"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1421.jpg",
+      "pixel_sha256": "6bbb8d2b4b5d0e8e4ad471dcca020e41e56f13b04d2fbc79c54f975ef87b1712"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1268.jpg",
+      "pixel_sha256": "1ed3113b87aba111060026a28f2895e4ec7ded3928eeabfd0b1296cc18630608"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2728.jpg",
+      "pixel_sha256": "fe81c064579b31a4cff6c868181bea19f83df9877b2f502b057a455a75d0f061"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_229.jpg",
+      "pixel_sha256": "551ff2dcac9ba5e7f11a854040d5db4b8a6faba2e7dfe050d9836ad651bb955b"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_100.jpg",
+      "pixel_sha256": "a3fca6a28c4c54b6157cf84593e2a4c03e76536e97177d002aee41f685a71ba1"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_911.jpg",
+      "pixel_sha256": "83cf8ecb53179f5a6550ff238db7a268094e39e21f7ce181d88a5bf546ca7b36"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2413.jpg",
+      "pixel_sha256": "0901a5ac00ef1bb2bbf90d20d030df7a37af9155e9141bb005421b711a686eeb"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1516.jpg",
+      "pixel_sha256": "5707cdf9b5e7c36bd04bcc0c5fba3c8327d469a6e2fecf79e7572399cb7f731f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_625.jpg",
+      "pixel_sha256": "84e9d97b5c0e68bbcf910a8168450ee1354a1f86bdc4d6de1be22685eb2f3b6f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_562.jpg",
+      "pixel_sha256": "1cf50170b9f565bbb4563c1dedb0e776dd478ddf9d208e44a0ae0d1722a1c547"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2947.jpg",
+      "pixel_sha256": "a1aeecad4e688d19cc131530021593011a53a09d0790e5887d7f7fa80073b63f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_454.jpg",
+      "pixel_sha256": "67aceef3325184f0ab0b11727cd2ca3a4cc1f0efdaaee703c8a40782d640c8e6"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2083.jpg",
+      "pixel_sha256": "cafbf2e66d645a9137b02a1ec4c8ec53cec35a4cabe7e9610d7b16350213c472"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_381.jpg",
+      "pixel_sha256": "74e431d49b1e733ab5cd68cdb46a0f4bb132e1c1770f38475ab5875e878bafb0"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1078.jpg",
+      "pixel_sha256": "0cc793e19c0b41963a25cfe9932ec604721baee8e2596cd8c51c545818833a61"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_21.jpg",
+      "pixel_sha256": "ea75330cbb12a77dd968a11cd9b758be19c3dea7e45fe05b446e614d20d42300"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1661.jpg",
+      "pixel_sha256": "f3af67fbc1e6ace9c44682a76f6c5da589924bfdaa546affbbe18ca6912b2eae"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1834.jpg",
+      "pixel_sha256": "e173ebbf54a86b569cc549b01a1646c725f64ed165e1eb4607d5239f2fc50517"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2488.jpg",
+      "pixel_sha256": "e6c92eb84690b0f35a7cb8a2acdd97a151519ecb59722df912338f28b63f5874"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2605.jpg",
+      "pixel_sha256": "dd944a211a9757e94b244471a846cae5ef5da0d4c443c38fb9b50549b1d8aeea"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2793.jpg",
+      "pixel_sha256": "71fcd09f20f033e22fd225846937af222e553707b7f7f35e746fdbf84c3eee49"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1424.jpg",
+      "pixel_sha256": "3411dbc2dfd26618bb157e8dd94f8dd530bdda14d48d75e06a738123d0bb8b8e"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2907.jpg",
+      "pixel_sha256": "53f3eae9b24a699563588635a3d8658e01459800c9d0e50f1a47d2c71b80525e"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1478.jpg",
+      "pixel_sha256": "61c333a650b75d494459b631d14ba57730de1a56d0743b9aeb8105a108c823a2"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_425.jpg",
+      "pixel_sha256": "9facee3aac8e3fb7514564c5acb276d2b890b4978f929787cc406c87e56ab026"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1903.jpg",
+      "pixel_sha256": "f9e5172545bf0a65c666300e2c55a0c694c0351e75e43a798cd65b833e35654c"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2452.jpg",
+      "pixel_sha256": "9a50ecacfef7784a10e5afa0f690e7fb9f82bd741505557097a52816fbee2c2b"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_980.jpg",
+      "pixel_sha256": "1d05107c45038434db96b75929101aae898146b497d9c7009e3acaa5a151aee6"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2419.jpg",
+      "pixel_sha256": "ea9aa71f172fba5f2f005451d863c7a09c859da3ddc8dd07d189c448fae76487"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_125.jpg",
+      "pixel_sha256": "3d17651b4acf0c44d22066054f54bfa61ac2510f44782b5128ee35b655bd1cdf"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1676.jpg",
+      "pixel_sha256": "c29dcfaca2ea9349c238a9ae46d8563f44cfd6a4059788751baf4184494caa46"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1698.jpg",
+      "pixel_sha256": "b28a192ae203dbfb43f82e6783bb3a7d7b144d4e35fb1651a0d33e86e26285e5"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1947.jpg",
+      "pixel_sha256": "e5e1a799f918d48de98151bc4b400f5562d128a34a9bdca668c0bef7512254b0"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2899.jpg",
+      "pixel_sha256": "513de01d12c92024fa78c6d035afc2ac40b5d0b27c675208c74f9a5854ce11ce"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_709.jpg",
+      "pixel_sha256": "6666716c58601884539fa14b4c55cd825dcabce0063f4ad59ce9f96dbe2b020c"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_121.jpg",
+      "pixel_sha256": "29e064b03e7ba9cfd4c9df1c5e3e2c7f6d9ee04ffc3444e79eb98b77dbb39d7f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1717.jpg",
+      "pixel_sha256": "b4379e9561855f596c904ffc6290f75d8e51eabf4c5174f470fc8fbeb7c3b2ac"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2857.jpg",
+      "pixel_sha256": "82fc7999c147e48220b5694b6a972023fe8e20dd661e8e54b4f4acc6d31a71fe"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2286.jpg",
+      "pixel_sha256": "e5e313fcb5d161cda1c6e24ed0bb287c0ce9edb549ae82b9e698acc741b4c305"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1624.jpg",
+      "pixel_sha256": "90bee54351f96a7cebfcc782cee291ab395c6c72550ee020de1f1dca7057f06f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2602.jpg",
+      "pixel_sha256": "2b05fc15477d13b337a61ea83b3cc0d03d2f8abcd27ed23af874594be3829bab"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2028.jpg",
+      "pixel_sha256": "cdb93c395fc1d642efb5ae77a4fc8d861bdc81e93ccfd8ece0c8779af9149657"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1222.jpg",
+      "pixel_sha256": "0fe1f57064ddc2849b7ac112eee6bad052afa3e04fedfb2e3a78df210b51f377"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_97.jpg",
+      "pixel_sha256": "098a8d75576bd0a323703c428868380601ac19aad4cb428c7e870552993f7193"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1618.jpg",
+      "pixel_sha256": "5ea712a0a91f3f64432367b1155d28be8204c8ecb5b888d39c3aea96c97a1d08"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1156.jpg",
+      "pixel_sha256": "77aff57d33b38789e764356b6682ce22fb297b3d979457be92226ed844891715"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_639.jpg",
+      "pixel_sha256": "f8366f6da255da22fefcb2c47c0a2320ac2945ae6c41eebee4441454c2629ff6"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1764.jpg",
+      "pixel_sha256": "5545dc17a048d9bd643ac89d0b79592c5d3d291895b56adee8742a92ec192a1c"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2792.jpg",
+      "pixel_sha256": "7152462e9f8a6f3942cf7551d532d636106afd51f61bb03b35b20994a8b100e3"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2229.jpg",
+      "pixel_sha256": "6d7e68ba2cd813d7e7a2f3211809847b8761a1476e7fa4f738fb53cb92945238"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_479.jpg",
+      "pixel_sha256": "537a90941617d4b193246e68838207dc28edc1e1ca6cd6b2106606955627512c"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2562.jpg",
+      "pixel_sha256": "1819bf408356b9fb4f7558f193d0f2b883b83dac92080480dd25cc5d4deae69f"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1265.jpg",
+      "pixel_sha256": "23ff3c2848f23f98ea2d2bc16138ad0d07683d46cfaa9cfbb2b33626ca77b547"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_2632.jpg",
+      "pixel_sha256": "b8cd276665d75dbe7fc0ae8b10fda4b4e5b5d82c0adc611bd972430e562f3206"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_807.jpg",
+      "pixel_sha256": "4825bef4aaa29fe2050348cd5b98eb8272e272e01984cab1b674699f4e907e29"
+    },
+    {
+      "label": "Residential",
+      "archive_member": "EuroSAT_RGB/Residential/Residential_1776.jpg",
+      "pixel_sha256": "b669a7da2eac7c2bdc5fe4dbbf44276bd14ef62a66646fad03e6ad4b85a4e985"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2181.jpg",
+      "pixel_sha256": "3ef95b57d67c30bb16519515f29b3384f17286d4b302ee46b314037eb710a0f8"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2458.jpg",
+      "pixel_sha256": "25c2f1de608b583a841dd525dbfec4308f71a88510692d665aede88b9948b6d3"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1867.jpg",
+      "pixel_sha256": "7560a680804f4413ddfdfed264252cab6ab80873179249c44d5bf4da6a7f2549"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_851.jpg",
+      "pixel_sha256": "392fe618585c3324a39cef4947b9f3139ea5cc4480fd0cd3310308cc63e5d604"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2158.jpg",
+      "pixel_sha256": "4befb4dd294aad71128cdd3083bb8432ead5ffa633265f85af169b86d9e90097"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1916.jpg",
+      "pixel_sha256": "c3b700c45d7a4bc1a957cdbd5b42236156d3d72c3ad484b07a77fa1811a68fb5"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2391.jpg",
+      "pixel_sha256": "e84d6dbfc824d06c52629bbe8495c2a5645fc8ee7dd7bb76cbb87173bb4059f5"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1233.jpg",
+      "pixel_sha256": "c1c36fd1ab9280690d7e37fa92ac3bc82d43524ef2768884a35acd9d2ab51536"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1340.jpg",
+      "pixel_sha256": "eca2d87b5b17604351537278ef7c517477e965d47e53c3436915467462d2cde7"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1597.jpg",
+      "pixel_sha256": "0fd42a8428cb6e8bb3db4e406f02b935c7b4afd9f57a814b72b1b3874b57aea3"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_342.jpg",
+      "pixel_sha256": "9f5fe7ea960d75b97e811ec340be6cf3df6d7791cbef3b10d10fdf846f7a898f"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1533.jpg",
+      "pixel_sha256": "5853413d9cc268c39a9d8f087045fefda690a18213d6c89b5fce95911e702a6c"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1791.jpg",
+      "pixel_sha256": "a4e4f8311c9b822b040c128ffc39b269a99ae76ee89ac59f2e50978a930c2868"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_796.jpg",
+      "pixel_sha256": "9715580a16fc6b9c6ef9d214792788eab9a428e656f7726e2bf643e4e7e388c2"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2467.jpg",
+      "pixel_sha256": "ef55e7a9b17fe23711309bfb5917be8023537554ae0bfddf83841f29c2861f9b"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1939.jpg",
+      "pixel_sha256": "9c1b91568c2f20fc5c41464e22b366577707c83efa3c7b016876c42aabe9958e"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_359.jpg",
+      "pixel_sha256": "e6d219111a1193cc30a3e9623d1ecb85f2dbc9a06f72b126a83c13c79f3ec614"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1826.jpg",
+      "pixel_sha256": "df1827ba717fc7d2834e41e14beef34be9fda3386dff5228d042b1f6a3bb7c86"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2139.jpg",
+      "pixel_sha256": "bf52bca0255a2414b4d9a792f0c4e7780a88db8ff0d07cd196f3b3a8232ba133"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1683.jpg",
+      "pixel_sha256": "f870c22e3f56451aadf3fbe6f4a766d80f3ea6331694d10e6e9e3eaa71d1d38c"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1716.jpg",
+      "pixel_sha256": "48f843d3f67a10f985e0aec289bc4da7b4a1aa2d14b3b441d7a7d7495e6e247c"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2387.jpg",
+      "pixel_sha256": "ea62998ce245f708d9a62916916276e4ddafdebb1854128a713cca78ffb6a326"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2307.jpg",
+      "pixel_sha256": "862893478ed1bb4ca28cbc4b2fd61271f5968024a09c59a78c4db81c11599da0"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2480.jpg",
+      "pixel_sha256": "692f858146d2e4dd796e46d4c372a8cc342f139880c046c4b1f2c0e28ea29b3f"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1309.jpg",
+      "pixel_sha256": "4d96e22aa8791e6d98dac13e570ff632b2fdae93984e306774208818ed1c7a3c"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_761.jpg",
+      "pixel_sha256": "4787c3bb663effb78f1f20cc1a663f4ef09b77a0d4f3ef23b705ced4ee33cad1"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1810.jpg",
+      "pixel_sha256": "2bfdca8656c364195d61232dbc53cf128e9b313d2587af76f4e87aa995023273"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2399.jpg",
+      "pixel_sha256": "7213a77665ddcd5ce2f1db069afab36d8820bb56eb1b3bbbb70eb14aa0c02a3e"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_111.jpg",
+      "pixel_sha256": "5a6d2f1a07663affd93b8d7d0a9d731a1ceb9a02a7e12f60ed9fd9aac9e8714b"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1943.jpg",
+      "pixel_sha256": "3cd4c753710a006ab0dd1359ab8d02558dbbcdd0c3aef62bc4fc145d75fad175"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2257.jpg",
+      "pixel_sha256": "f57d5e1f5b84324b40aaeffc4d7e62c8be0f54aa9dc83119632988268210f181"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2490.jpg",
+      "pixel_sha256": "8678c872a5076077b8efcad7992af0d3438bf4c82e970e325325fb9d25c5bfe9"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_958.jpg",
+      "pixel_sha256": "c23f1c1ebe6b5f34d9f489b80a669306065fb4ee26903aa2fb2e17e53605f6c3"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1130.jpg",
+      "pixel_sha256": "fe2705856a545aa337f79000fd73534c6668d629c909026b7c58f7da27609e31"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2255.jpg",
+      "pixel_sha256": "1cf4b8b6c5fe9746cbb6faf131d094e5d992751dd9c9579c91129e3b246ae3e4"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1226.jpg",
+      "pixel_sha256": "f1925f3a7b7ea523d9148794036cfbcbe4ac3d9a3349dc40f837445913686fce"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1990.jpg",
+      "pixel_sha256": "a11409b2376c06a7d8f099727da5d3d8103319bef9f2fcf24ef11f7e33aa1f56"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1408.jpg",
+      "pixel_sha256": "4a9655d207dde4986dda0a193dd5c0179f2af07c0f546d3e31cc7f57aaa1d660"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_297.jpg",
+      "pixel_sha256": "d2e3f43ecb6f8e90738e7ecbc17c63b58ddc77c151498895a638c0acb54b9e76"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1814.jpg",
+      "pixel_sha256": "458061ad883ee5b3964c97946ba74779a4ba1fd4c9ebfc14a851f7dff106a204"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1151.jpg",
+      "pixel_sha256": "fa4412aece04c2ea7f64c5e7ce9612cd54987113f35fd2ea55a942b7f78546d9"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_929.jpg",
+      "pixel_sha256": "972108db99d9567ff158dc1a00d2e3b46877aa8976d725d71113bb45f7b0a740"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_48.jpg",
+      "pixel_sha256": "b564bdf5f23ed72ffad5c928053fa30715bab70a7205d7061dc39d39974dbb7a"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1923.jpg",
+      "pixel_sha256": "ee25a769c2362076ab87ebc79000e0f7730347698a2658b3f30320d6b86da872"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1287.jpg",
+      "pixel_sha256": "088540cfe656b78132a1a7b25cb63a3b42a67ed90bc36e9c6e3ed1b560fc15ad"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1968.jpg",
+      "pixel_sha256": "cbe75471a6140002cacfb8837271d460b8e7d953f069d7960e2b873881e9ce29"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_196.jpg",
+      "pixel_sha256": "31f81cf2100fd22a25eb5b9d596f0e1d34c27ee94fc56d7eb734be46273fa62f"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1665.jpg",
+      "pixel_sha256": "593df6c0d3330ca97731dd3f8952092b08c4379891b70e57510f6cb8e26d5bf6"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_988.jpg",
+      "pixel_sha256": "fd2b0d5f830b41619484d96943e563ecba0fdeb3091956761b126b83715dba6e"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2450.jpg",
+      "pixel_sha256": "62552ef77cc1a3ecc82256ef78354a02baa987c8225eecba196873e2b599d7ea"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2489.jpg",
+      "pixel_sha256": "fac69ce1dd9ede390b070f5617fbfe3adff9ddbcd65b79274d66251e7efe5861"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2344.jpg",
+      "pixel_sha256": "72f3b3b85ae5dd9ffc67c4de814da08eb6e372e64598d38837997027b0814dbf"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1467.jpg",
+      "pixel_sha256": "a7074001bf3db4790790b446cf38cc91d929d736d75316419256ee548e51532e"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1334.jpg",
+      "pixel_sha256": "6431ec58d82b73a00046b4c51ffbcf0e60c79cfecf5884f631024f352e29ba0b"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2027.jpg",
+      "pixel_sha256": "0f52bfdc0be2297eef07ed41f46f552ad3b46b5f492f8350347ed2f45e0c338c"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1082.jpg",
+      "pixel_sha256": "d54e7f72e28a582db9fce531b20ceefc440f72ec6ea3eed79cf78fdbde09beaf"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_1562.jpg",
+      "pixel_sha256": "5282f44798e50207feecdf5a3ae4408fa7b76a5795f57c4cc2c0faac69052483"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_486.jpg",
+      "pixel_sha256": "f1718865d7467772d8aaa6a67ee393e38cbc883f46c304cd67f26586253a2bd7"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_2141.jpg",
+      "pixel_sha256": "7ab7fd6769061067a7bd39be7fbdc52e462dcb61f41ef434e1728f67cb816062"
+    },
+    {
+      "label": "River",
+      "archive_member": "EuroSAT_RGB/River/River_81.jpg",
+      "pixel_sha256": "f4b8a4c3eb3c7aa2c123f1e767346fb4931c5993ac0c18915af5e635b940c3e9"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_473.jpg",
+      "pixel_sha256": "8822001d1f8bd086d52064350db1118857e6c619037801fda99c779b54d7f37b"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2447.jpg",
+      "pixel_sha256": "91fcf6e5dd0e8ecd7bc14a45d24bf568922d9a897b0eaa85723410ac029a917b"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2607.jpg",
+      "pixel_sha256": "62966e9f3a1f3ca1c89b87d358d8362b6bd075c046e3acbb546fa1b2bb42e127"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_945.jpg",
+      "pixel_sha256": "8f94996ff2832b35a5abb6970375b7d749f2c08c7e6f1e446582ce894e13c2b9"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1357.jpg",
+      "pixel_sha256": "84ed501f1c67a341c5a4a76316b1ffc48d4d3deb81937b659a8c547816470a36"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2465.jpg",
+      "pixel_sha256": "4b30f3ad4cc36d7b3f0b62e8f423e0873d50348613776304061658e0d0f1b4de"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_557.jpg",
+      "pixel_sha256": "de7af953e13c560f60b2b38bd645ccdb20fcec8b892b861ea78545e94d9871ae"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1558.jpg",
+      "pixel_sha256": "c896c4088f0682c6ffdfefbdc2810c2bd131837bda6be7d2469df83e3f71e17a"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1435.jpg",
+      "pixel_sha256": "41396fcf1074b6c433ffde7ad07ceb057bfe0140c6e1a3d7472c84e492b8565b"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1037.jpg",
+      "pixel_sha256": "c0602344a3b113855c831a6b0d44d4b542ea3b1d5b9081daa0f02b5e98e16d61"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1986.jpg",
+      "pixel_sha256": "0e58c06713481c85b277ad9d9bc72a2765cec91be7dfe8be38d67d8da312308a"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1673.jpg",
+      "pixel_sha256": "7dd8fabd3717ad92f7f72a4ea08791e5f633a3faf5608c19cca5fc3825196475"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2087.jpg",
+      "pixel_sha256": "61b2d6527720ad35eb645355e155d3597fd967694d1f0389bb671730e534951e"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_546.jpg",
+      "pixel_sha256": "531335d5177a7d952a940f1871c7931c735cf54b07bf5f599d78e0c59f8156bf"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1175.jpg",
+      "pixel_sha256": "d4d113d645c878be5cc2e0cab2f65485decfe7df10dc1d29638fe7eddfecf482"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_429.jpg",
+      "pixel_sha256": "51a719b74bc641c01e30579cc05b34295c23dfc5e9d644e0e5469b45c616312f"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1813.jpg",
+      "pixel_sha256": "07cd9dced07a2920c8708c270ec5e3b479b45dae34bedd06c7955b6c6013995f"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1213.jpg",
+      "pixel_sha256": "09781ab697a3d71c6fac0b5971289955eff3c82e9565970c63758d7dcd8a18fa"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2861.jpg",
+      "pixel_sha256": "15f047438de4e7137a6541dafe5b2c37c648ecdc01b202768086f7eba724499f"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_760.jpg",
+      "pixel_sha256": "73835c8461b1f5d2ca585e1404e169966adf0c9ddfcd6869d0d18135ca346227"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_900.jpg",
+      "pixel_sha256": "b141acb3f31c1849ee94de2e71a4c89502c18850bec4be6fb4ea5191835e1eb2"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2406.jpg",
+      "pixel_sha256": "4ed71b2e758ac280797eaad9b6d57ecc23bdf6682c5e742ea8903c5a42e6c21c"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_198.jpg",
+      "pixel_sha256": "5d2294c662293b1c4e1bc828bf17a4d9c3cd3f2b0db4cc151dd97069303df049"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2821.jpg",
+      "pixel_sha256": "bdd46822a9826719f51fea497671cdf4ef7483b362fedb9daebeb1ab86549b2c"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_996.jpg",
+      "pixel_sha256": "0d493ab3cfceebc5a23e919fc63823046111023b94fbf57ed6321810580f623f"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_519.jpg",
+      "pixel_sha256": "f25f4714f9abedb58cb35ddc4848f847e347aadd38d1e080266bea7ccf1f4dbf"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_248.jpg",
+      "pixel_sha256": "88b3af003265944b6ce14ca6de794feffc574deda750a367f3784fe778ddd771"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2542.jpg",
+      "pixel_sha256": "ba63808d2f8d3037edaa5d6bf3496180595822e85ad34bfcc737a1b5aeb7eab1"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_605.jpg",
+      "pixel_sha256": "5994c1be8bbce916c90afd9c7884e501f4b07ec8807d180a41dd1d191c94c2b2"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1424.jpg",
+      "pixel_sha256": "f99756c850d93b18c879e4a8c68c43f29acd52165e8dc6e1618ada04b2b2365e"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_345.jpg",
+      "pixel_sha256": "564f01163369e9c9b312bd481376db9020f9675e08e4e20bbd91cacf9ca45645"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2080.jpg",
+      "pixel_sha256": "99b0471b408fb5c4e9f2eb02c7b5e1674ef8b4642451077a62e2344ea52c1863"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_59.jpg",
+      "pixel_sha256": "2061b9682b4dedd73bd86e71e7824016f0ebe951942d7c13150eef6da6cdd658"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2775.jpg",
+      "pixel_sha256": "3ec23813be44fd139c71a0c24c8baaea21a062ce5409692e332124948dcd8bce"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_471.jpg",
+      "pixel_sha256": "3bab58d61604da9ed337f86287ecb9ec80261466036489d772ddb0790e1fd50b"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2863.jpg",
+      "pixel_sha256": "ea432b32b075bd3625c5f6280f961d66fcaf311cb68f61cad4e5a50a07de7632"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2579.jpg",
+      "pixel_sha256": "0b736cc81ca1258df00b856c9866a98cd8feb2c380a25af206dd62b96a3acf61"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2565.jpg",
+      "pixel_sha256": "110ac6c010c1d757ca953389345fbce7636b7caadcd5511331f9abc930fc33c4"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2705.jpg",
+      "pixel_sha256": "56c09e79c8fb368016d3320f6b03750b91c7a0f736d5249cb1d2d4f27a84e914"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2109.jpg",
+      "pixel_sha256": "96ba0b90a69f8a2dc860c686ebeb36b7b67224eb7836ebce9895f41704a7dd5e"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_687.jpg",
+      "pixel_sha256": "8f297d7d98462cd02c379e7f301c41f6fe986a48b83c7517e66a6965615bc81b"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_751.jpg",
+      "pixel_sha256": "b4cb115636e5677eacc4cff36a8f4dc143893c88d9d2684660fc9ac2ad1533ee"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2102.jpg",
+      "pixel_sha256": "f9947d6e5be5570c52594fdc7ea99f5911c4b9d752fa207fa2b4f93996653c61"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_15.jpg",
+      "pixel_sha256": "9ba624ab72e2da26138720fbde114d589fe238c3d1702388c0302dd520841892"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2289.jpg",
+      "pixel_sha256": "2a9756c4daa7d72a470e1f125d9f3e320fc8d794c0f2d4ddbab190f287b3831c"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_782.jpg",
+      "pixel_sha256": "bca3e6461e7ffa6051d96842377ae9bc0216acf5c07be09c915ccfbac2abf6d9"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2558.jpg",
+      "pixel_sha256": "f9308ded8667b7f2305119590eecb886a4ba65a6c8ce43995babbbdefa955bfd"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1668.jpg",
+      "pixel_sha256": "d19188d84914756651e895578e81baffe9d817138333f07cb5621212bdd7769a"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_397.jpg",
+      "pixel_sha256": "3d861192212c76bea7b96d1e17e3a15602bd5a95ed029b00cca30f87a55cf40f"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1096.jpg",
+      "pixel_sha256": "37be5cffa9a4993fe3b6ac9c94be55879930b85bacb0ae80bb65307ffa1cf39a"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_649.jpg",
+      "pixel_sha256": "f0ba0120b895bb158d604cfda878801d9ed2ef6a980acba2312825baef38b7fe"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2148.jpg",
+      "pixel_sha256": "b5f25909c852ede556a51443b0ae23a6b74525dd612e480331b32e224e814689"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1132.jpg",
+      "pixel_sha256": "091c7e1a526528284c1861f511270bc848f1e5598baa8812e07864dde00fb822"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_237.jpg",
+      "pixel_sha256": "f4ba9a7af57b37662924672c88cf12a7c8aa524b8f9c372f85013030cd674980"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2227.jpg",
+      "pixel_sha256": "529a58d973b8ebb79c7e4c574f9028c1edd908e9efd0eb4c7d42647a6dbfe8e0"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_381.jpg",
+      "pixel_sha256": "1eeb06bcbdeca4c0548df0ee14845f008c050850cb2052a035294a181b406df9"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1601.jpg",
+      "pixel_sha256": "505c1ce026836b9eb2617d52acb17ce8f488058c905cb92028c774df4a811a69"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1962.jpg",
+      "pixel_sha256": "03c2d85b98728920ab9db0da6297b39186e3c3026c110af775f68ccfb82a6567"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_2092.jpg",
+      "pixel_sha256": "f6e1ae54f486683248691e54f9fe4dc89e390e41649f1cb9000defaf157068b8"
+    },
+    {
+      "label": "SeaLake",
+      "archive_member": "EuroSAT_RGB/SeaLake/SeaLake_1368.jpg",
+      "pixel_sha256": "21492f431a8acb16a9aee4002ce32da1c50071e8f65a79f2c46da656ebb04e7c"
+    }
+  ]
+}
